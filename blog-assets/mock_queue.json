@@ -1,212 +1,227 @@
 {
- "note": "모의고사 해설 회차 진행표. 발행 실행마다 done이 아닌 첫 회차를 처리하고, 티스토리 3편+블로그스팟 3편 발행 후 done:true와 날짜를 적어 push. 휴일(평일 정오 실행 건너뜀): 2026-11-19(수능), 2026-11-20(재량휴업), 2026-12-25.",
- "schedule": {
-  "weekday": "평일 — '평일 모의고사 해설 (김광훈 컴퓨터)' 예약, 김광훈 컴퓨터 크롬(Browser f29c211c-be1e-4e8a-bfce-047900fcded6)",
-  "weekend_holiday": "주말·평일 공휴일 — '주말 모의고사 해설 (이 노트북)' 예약, 집 노트북(LGGRAM17)",
-  "publish_times": "글 발행(예약) 시각은 모두 12:00~13:00: 티스토리·블로그스팟 각 3편 12:00 / 12:30 / 13:00",
-  "exceptions": {
-   "2026-11-19": "수능 특별판(집 노트북 저녁, 별도 예약)",
-   "2026-11-20": "5월 고3(집 노트북 저녁)"
-  }
- },
- "queue": [
-  {
-   "code": "0324g1",
-   "name": "3월 고1",
-   "done": true,
-   "date": "2026-11-15"
+  "note": "모의고사 해설 회차 진행표. 발행 실행마다 done이 아닌 첫 회차를 처리하고, 티스토리 3편+블로그스팟 3편 발행 후 done:true와 날짜를 적어 push. 휴일(평일 정오 실행 건너뜀): 2026-11-19(수능), 2026-11-20(재량휴업), 2026-12-25.",
+  "schedule": {
+    "weekday": "평일 — '평일 모의고사 해설 (김광훈 컴퓨터)' 예약, 김광훈 컴퓨터 크롬(Browser f29c211c-be1e-4e8a-bfce-047900fcded6)",
+    "weekend_holiday": "주말·평일 공휴일 — '주말 모의고사 해설 (이 노트북)' 예약, 집 노트북(LGGRAM17)",
+    "publish_times": "글 발행(예약) 시각은 모두 12:00~13:00: 티스토리·블로그스팟 각 3편 12:00 / 12:30 / 13:00",
+    "exceptions": {
+      "2026-11-19": "수능 특별판(집 노트북 저녁, 별도 예약)",
+      "2026-11-20": "5월 고3(집 노트북 저녁)"
+    }
   },
-  {
-   "code": "0324g2",
-   "name": "3월 고2",
-   "done": true,
-   "date": "2026-11-17"
-  },
-  {
-   "code": "0324g3",
-   "name": "3월 고3",
-   "done": true,
-   "date": "2026-11-18"
-  },
-  {
-   "code": "05g3",
-   "name": "5월 고3",
-   "done": true,
-   "assets": "blog-assets/v2_05g3/ (commit e38cb33; 이미지 a1a9426)",
-   "tistory_left": [],
-   "tistory": {
-    "P1": "https://kkhland.tistory.com/entry/2026-5월-고3-영어-모의고사-듣기-해설",
-    "P2": "https://kkhland.tistory.com/entry/2026-5월-고3-영어-모의고사-독해-18-30-해설",
-    "P3": "https://kkhland.tistory.com/entry/2026-5월-고3-영어-모의고사-독해-31-45-해설"
-   },
-   "blogspot": [
-    "https://kkhnote.blogspot.com/2026/11/mock-05g3-imp.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-05g3-blank.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-05g3-order.html"
-   ],
-   "blogspot_date": "2026-11-20",
-   "note": "jsDelivr가 저장소 50MB 초과로 일부 파일(q22·q26·q37·q39·v2prep.js 등)에 'Package size exceeded'를 돌려줌 → 티스토리 BASE는 https://raw.githubusercontent.com/KKHLAND/edu-hub/e38cb33/blog-assets/v2_05g3/ 사용, v2prep.js도 raw에서 eval",
-   "date": "2026-11-20",
-   "note2": "11/20 사용자 요청으로 이슈 팩트체크 2편 대신 P2·P3도 11/20 발행 → 11/21 실행은 다음 회차(6월 고1)부터"
-  },
-  {
-   "code": "06g1",
-   "name": "6월 고1",
-   "done": true,
-   "date": "2026-11-21",
-   "assets": "blog-assets/v2_06g1/ (85e4b3f, hard HTML cdab6e6)",
-   "tistory": {
-    "P1": "https://kkhland.tistory.com/entry/2026-6월-고1-영어-모의고사-듣기-해설",
-    "P2": "https://kkhland.tistory.com/entry/2026-6월-고1-영어-모의고사-독해-18-30-해설",
-    "P3": "https://kkhland.tistory.com/entry/2026-6월-고1-영어-모의고사-독해-31-45-해설"
-   },
-   "blogspot": [
-    "https://kkhnote.blogspot.com/2026/11/mock-06g1-imp.html",
-    "https://kkhnote.blogspot.com/2026/11/blog-post_21.html",
-    "https://kkhnote.blogspot.com/2026/11/blog-post_284.html"
-   ],
-   "note": "②·③ 맞춤 퍼머링크가 적용되지 않아 자동 주소로 게시됨 → 시리즈 링크를 실제 주소로 고쳐 업데이트함. 블로그스팟 이미지는 raw.githubusercontent 사용."
-  },
-  {
-   "code": "06g2",
-   "name": "6월 고2",
-   "done": true,
-   "assets": "blog-assets/v2_06g2/ (이미지·티스토리 HTML 1dd125c, 고난도 썸네일 fa1d6f5, hard HTML ead0af2)",
-   "blogspot": [
-    "https://kkhnote.blogspot.com/2026/11/mock-06g2-imp.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-06g2-blank.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-06g2-order.html"
-   ],
-   "blogspot_date": "2026-11-23 (12:00/12:30/13:00 예약)",
-   "tistory_left": [],
-   "note": "11/23 6편 모두 12:00/12:30/13:00 예약. 티스토리는 발행마다 카카오 캡차(사용자 입력). 태그는 #tagText를 JS focus 후 타이핑(좌표 클릭 시 본문에 들어감, 'A' 링크 클릭은 태그 수정 모드).",
-   "date": "2026-11-23",
-   "tistory": {
-    "P1": "https://kkhland.tistory.com/entry/2026-6월-고2-영어-모의고사-듣기-해설",
-    "P2": "https://kkhland.tistory.com/entry/2026-6월-고2-영어-모의고사-독해-18-30-해설",
-    "P3": "https://kkhland.tistory.com/entry/2026-6월-고2-영어-모의고사-독해-31-45-해설"
-   }
-  },
-  {
-   "code": "06g3",
-   "name": "6월 모평 고3",
-   "done": true,
-   "date": "2026-11-24",
-   "tistory_left": [],
-   "assets": "blog-assets/v2_06g3/ (스크린샷·티스토리 HTML dc4afb5, 고난도 썸네일 a421add, hard HTML 6216f12)",
-   "blogspot": [
-    "https://kkhnote.blogspot.com/2026/11/mock-06g3-imp.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-06g3-blank.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-06g3-order.html"
-   ],
-   "blogspot_date": "2026-11-24 (12:00/12:30/13:00 예약)",
-   "tistory": {
-    "P1": "https://kkhland.tistory.com/entry/2026년-6월-고3-영어-모의고사-듣기-117번-해설-대본·해석·어휘",
-    "P2": "https://kkhland.tistory.com/entry/2026-6월-고3-영어-모의고사-독해-18-30-해설",
-    "P3": "https://kkhland.tistory.com/entry/2026-6월-고3-영어-모의고사-독해-31-45-해설"
-   },
-   "note": "새 해설지(1~45 전체, 문항당 1페이지) 첫 적용 회차. P1은 11:40 발행(자동 슬러그), P2 12:3x 즉시 발행, P3 13:00 예약."
-  },
-  {
-   "code": "07g3",
-   "name": "7월 고3",
-   "done": true,
-   "date": "2026-11-25",
-   "tistory_left": [],
-   "assets": "blog-assets/v2_07g3/ (스크린샷·티스토리 HTML·썸네일 1cbf288, hard HTML e0f1728)",
-   "blogspot": [
-    "https://kkhnote.blogspot.com/2026/11/mock-07g3-imp.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-07g3-blank.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-07g3-order.html"
-   ],
-   "blogspot_date": "2026-11-25 (12:00/12:30/13:00 예약, 라벨 5개 적용)",
-   "tistory": {
-    "P1": "https://kkhland.tistory.com/entry/2026-7월-고3-영어-모의고사-듣기-해설",
-    "P2": "https://kkhland.tistory.com/entry/2026-7월-고3-영어-모의고사-독해-18-30-해설",
-    "P3": "https://kkhland.tistory.com/entry/2026-7월-고3-영어-모의고사-독해-31-45-해설"
-   },
-   "tistory_date": "2026-11-25 (12:00/12:30/13:00 예약)",
-   "note": "새 해설지 스크린샷 방식 2번째 회차. 티스토리 캡차 만료 2회(P1·P2) 후 재시도로 저장."
-  },
-  {
-   "code": "09g1",
-   "name": "9월 고1",
-   "done": true,
-   "date": "2026-11-26",
-   "tistory_left": [],
-   "assets": "blog-assets/v2_09g1/ (스크린샷·티스토리 HTML·썸네일 ec47f24, hard HTML 4a7575b)",
-   "blogspot": [
-    "https://kkhnote.blogspot.com/2026/11/mock-09g1-imp.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-09g1-blank.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-09g1-order.html"
-   ],
-   "blogspot_date": "2026-11-26 (12:00/12:30/13:00 예약, 라벨 5개 적용)",
-   "tistory": {
-    "P1": "https://kkhland.tistory.com/entry/2026-9월-고1-영어-모의고사-듣기-해설",
-    "P2": "https://kkhland.tistory.com/entry/2026-9월-고1-영어-모의고사-독해-18-30-해설",
-    "P3": "https://kkhland.tistory.com/entry/2026-9월-고1-영어-모의고사-독해-31-45-해설"
-   },
-   "tistory_date": "2026-11-26 (12:00/12:30/13:00 예약)"
-  },
-  {
-   "code": "09g2",
-   "name": "9월 고2",
-   "done": true,
-   "date": "2026-11-27",
-   "tistory_left": [],
-   "assets": "blog-assets/v2_09g2/ (스크린샷·티스토리 HTML·썸네일 5056639, hard HTML c0d08b7)",
-   "blogspot": [
-    "https://kkhnote.blogspot.com/2026/11/mock-09g2-imp.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-09g2-blank.html",
-    "https://kkhnote.blogspot.com/2026/11/mock-09g2-order.html"
-   ],
-   "blogspot_date": "2026-11-27 (12:00/12:30/13:00 예약, 라벨 5개 적용)",
-   "tistory": {
-    "P1": "https://kkhland.tistory.com/entry/2026-9월-고2-영어-모의고사-듣기-해설",
-    "P2": "https://kkhland.tistory.com/entry/2026-9월-고2-영어-모의고사-독해-18-30-해설",
-    "P3": "https://kkhland.tistory.com/entry/2026-9월-고2-영어-모의고사-독해-31-45-해설"
-   },
-   "tistory_date": "2026-11-27 (12:00/12:30/13:00 예약)"
-  },
-  {
-   "code": "09g3",
-   "name": "9월 모평 고3",
-   "done": false
-  },
-  {
-   "code": "10g1",
-   "name": "10월 고1",
-   "done": false
-  },
-  {
-   "code": "10g2",
-   "name": "10월 고2",
-   "done": false
-  },
-  {
-   "code": "10g3",
-   "name": "10월 고3",
-   "done": false
-  }
- ],
- "specials": [
-  {
-   "code": "suneung2027",
-   "name": "2027 수능 특별판",
-   "done": true,
-   "date": "2026-11-19",
-   "tistory": "https://kkhland.tistory.com/entry/2027-수능-영어-빠른-정답-총평",
-   "blogspot": [
-    "https://kkhnote.blogspot.com/2026/11/suneung-2027-imp.html",
-    "https://kkhnote.blogspot.com/2026/11/suneung-2027-blank.html",
-    "https://kkhnote.blogspot.com/2026/11/suneung-2027-order.html"
-   ],
-   "tistory_full": [
-    "https://kkhland.tistory.com/entry/2027-수능-영어-듣기-해설",
-    "https://kkhland.tistory.com/entry/2027-수능-영어-독해-18-30-해설",
-    "https://kkhland.tistory.com/entry/2027-수능-영어-독해-31-45-해설"
-   ]
-  }
- ],
- "note_blogspot_permalink": "맞춤 퍼머링크는 두 번째 글부터 숨은 이전 입력칸이 남아 적용 안 되는 일이 있음 → 게시 후 피드(/feeds/posts/default?alt=json)로 실제 주소를 확인하고, 시리즈 링크는 실제 주소로 넣을 것."
+  "queue": [
+    {
+      "code": "0324g1",
+      "name": "3월 고1",
+      "done": true,
+      "date": "2026-11-15"
+    },
+    {
+      "code": "0324g2",
+      "name": "3월 고2",
+      "done": true,
+      "date": "2026-11-17"
+    },
+    {
+      "code": "0324g3",
+      "name": "3월 고3",
+      "done": true,
+      "date": "2026-11-18"
+    },
+    {
+      "code": "05g3",
+      "name": "5월 고3",
+      "done": true,
+      "assets": "blog-assets/v2_05g3/ (commit e38cb33; 이미지 a1a9426)",
+      "tistory_left": [],
+      "tistory": {
+        "P1": "https://kkhland.tistory.com/entry/2026-5월-고3-영어-모의고사-듣기-해설",
+        "P2": "https://kkhland.tistory.com/entry/2026-5월-고3-영어-모의고사-독해-18-30-해설",
+        "P3": "https://kkhland.tistory.com/entry/2026-5월-고3-영어-모의고사-독해-31-45-해설"
+      },
+      "blogspot": [
+        "https://kkhnote.blogspot.com/2026/11/mock-05g3-imp.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-05g3-blank.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-05g3-order.html"
+      ],
+      "blogspot_date": "2026-11-20",
+      "note": "jsDelivr가 저장소 50MB 초과로 일부 파일(q22·q26·q37·q39·v2prep.js 등)에 'Package size exceeded'를 돌려줌 → 티스토리 BASE는 https://raw.githubusercontent.com/KKHLAND/edu-hub/e38cb33/blog-assets/v2_05g3/ 사용, v2prep.js도 raw에서 eval",
+      "date": "2026-11-20",
+      "note2": "11/20 사용자 요청으로 이슈 팩트체크 2편 대신 P2·P3도 11/20 발행 → 11/21 실행은 다음 회차(6월 고1)부터"
+    },
+    {
+      "code": "06g1",
+      "name": "6월 고1",
+      "done": true,
+      "date": "2026-11-21",
+      "assets": "blog-assets/v2_06g1/ (85e4b3f, hard HTML cdab6e6)",
+      "tistory": {
+        "P1": "https://kkhland.tistory.com/entry/2026-6월-고1-영어-모의고사-듣기-해설",
+        "P2": "https://kkhland.tistory.com/entry/2026-6월-고1-영어-모의고사-독해-18-30-해설",
+        "P3": "https://kkhland.tistory.com/entry/2026-6월-고1-영어-모의고사-독해-31-45-해설"
+      },
+      "blogspot": [
+        "https://kkhnote.blogspot.com/2026/11/mock-06g1-imp.html",
+        "https://kkhnote.blogspot.com/2026/11/blog-post_21.html",
+        "https://kkhnote.blogspot.com/2026/11/blog-post_284.html"
+      ],
+      "note": "②·③ 맞춤 퍼머링크가 적용되지 않아 자동 주소로 게시됨 → 시리즈 링크를 실제 주소로 고쳐 업데이트함. 블로그스팟 이미지는 raw.githubusercontent 사용."
+    },
+    {
+      "code": "06g2",
+      "name": "6월 고2",
+      "done": true,
+      "assets": "blog-assets/v2_06g2/ (이미지·티스토리 HTML 1dd125c, 고난도 썸네일 fa1d6f5, hard HTML ead0af2)",
+      "blogspot": [
+        "https://kkhnote.blogspot.com/2026/11/mock-06g2-imp.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-06g2-blank.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-06g2-order.html"
+      ],
+      "blogspot_date": "2026-11-23 (12:00/12:30/13:00 예약)",
+      "tistory_left": [],
+      "note": "11/23 6편 모두 12:00/12:30/13:00 예약. 티스토리는 발행마다 카카오 캡차(사용자 입력). 태그는 #tagText를 JS focus 후 타이핑(좌표 클릭 시 본문에 들어감, 'A' 링크 클릭은 태그 수정 모드).",
+      "date": "2026-11-23",
+      "tistory": {
+        "P1": "https://kkhland.tistory.com/entry/2026-6월-고2-영어-모의고사-듣기-해설",
+        "P2": "https://kkhland.tistory.com/entry/2026-6월-고2-영어-모의고사-독해-18-30-해설",
+        "P3": "https://kkhland.tistory.com/entry/2026-6월-고2-영어-모의고사-독해-31-45-해설"
+      }
+    },
+    {
+      "code": "06g3",
+      "name": "6월 모평 고3",
+      "done": true,
+      "date": "2026-11-24",
+      "tistory_left": [],
+      "assets": "blog-assets/v2_06g3/ (스크린샷·티스토리 HTML dc4afb5, 고난도 썸네일 a421add, hard HTML 6216f12)",
+      "blogspot": [
+        "https://kkhnote.blogspot.com/2026/11/mock-06g3-imp.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-06g3-blank.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-06g3-order.html"
+      ],
+      "blogspot_date": "2026-11-24 (12:00/12:30/13:00 예약)",
+      "tistory": {
+        "P1": "https://kkhland.tistory.com/entry/2026년-6월-고3-영어-모의고사-듣기-117번-해설-대본·해석·어휘",
+        "P2": "https://kkhland.tistory.com/entry/2026-6월-고3-영어-모의고사-독해-18-30-해설",
+        "P3": "https://kkhland.tistory.com/entry/2026-6월-고3-영어-모의고사-독해-31-45-해설"
+      },
+      "note": "새 해설지(1~45 전체, 문항당 1페이지) 첫 적용 회차. P1은 11:40 발행(자동 슬러그), P2 12:3x 즉시 발행, P3 13:00 예약."
+    },
+    {
+      "code": "07g3",
+      "name": "7월 고3",
+      "done": true,
+      "date": "2026-11-25",
+      "tistory_left": [],
+      "assets": "blog-assets/v2_07g3/ (스크린샷·티스토리 HTML·썸네일 1cbf288, hard HTML e0f1728)",
+      "blogspot": [
+        "https://kkhnote.blogspot.com/2026/11/mock-07g3-imp.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-07g3-blank.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-07g3-order.html"
+      ],
+      "blogspot_date": "2026-11-25 (12:00/12:30/13:00 예약, 라벨 5개 적용)",
+      "tistory": {
+        "P1": "https://kkhland.tistory.com/entry/2026-7월-고3-영어-모의고사-듣기-해설",
+        "P2": "https://kkhland.tistory.com/entry/2026-7월-고3-영어-모의고사-독해-18-30-해설",
+        "P3": "https://kkhland.tistory.com/entry/2026-7월-고3-영어-모의고사-독해-31-45-해설"
+      },
+      "tistory_date": "2026-11-25 (12:00/12:30/13:00 예약)",
+      "note": "새 해설지 스크린샷 방식 2번째 회차. 티스토리 캡차 만료 2회(P1·P2) 후 재시도로 저장."
+    },
+    {
+      "code": "09g1",
+      "name": "9월 고1",
+      "done": true,
+      "date": "2026-11-26",
+      "tistory_left": [],
+      "assets": "blog-assets/v2_09g1/ (스크린샷·티스토리 HTML·썸네일 ec47f24, hard HTML 4a7575b)",
+      "blogspot": [
+        "https://kkhnote.blogspot.com/2026/11/mock-09g1-imp.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-09g1-blank.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-09g1-order.html"
+      ],
+      "blogspot_date": "2026-11-26 (12:00/12:30/13:00 예약, 라벨 5개 적용)",
+      "tistory": {
+        "P1": "https://kkhland.tistory.com/entry/2026-9월-고1-영어-모의고사-듣기-해설",
+        "P2": "https://kkhland.tistory.com/entry/2026-9월-고1-영어-모의고사-독해-18-30-해설",
+        "P3": "https://kkhland.tistory.com/entry/2026-9월-고1-영어-모의고사-독해-31-45-해설"
+      },
+      "tistory_date": "2026-11-26 (12:00/12:30/13:00 예약)"
+    },
+    {
+      "code": "09g2",
+      "name": "9월 고2",
+      "done": true,
+      "date": "2026-11-27",
+      "tistory_left": [],
+      "assets": "blog-assets/v2_09g2/ (스크린샷·티스토리 HTML·썸네일 5056639, hard HTML c0d08b7)",
+      "blogspot": [
+        "https://kkhnote.blogspot.com/2026/11/mock-09g2-imp.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-09g2-blank.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-09g2-order.html"
+      ],
+      "blogspot_date": "2026-11-27 (12:00/12:30/13:00 예약, 라벨 5개 적용)",
+      "tistory": {
+        "P1": "https://kkhland.tistory.com/entry/2026-9월-고2-영어-모의고사-듣기-해설",
+        "P2": "https://kkhland.tistory.com/entry/2026-9월-고2-영어-모의고사-독해-18-30-해설",
+        "P3": "https://kkhland.tistory.com/entry/2026-9월-고2-영어-모의고사-독해-31-45-해설"
+      },
+      "tistory_date": "2026-11-27 (12:00/12:30/13:00 예약)"
+    },
+    {
+      "code": "09g3",
+      "name": "9월 모평 고3",
+      "done": true,
+      "date": "2026-11-30",
+      "tistory_left": [],
+      "assets": "blog-assets/v2_09g3/ (스크린샷·티스토리 HTML·썸네일 6ce4a3e, hard HTML dcd0778)",
+      "blogspot": [
+        "https://kkhnote.blogspot.com/2026/11/mock-09g3-imp.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-09g3-blank.html",
+        "https://kkhnote.blogspot.com/2026/11/mock-09g3-order.html"
+      ],
+      "blogspot_date": "2026-11-30 (12:00/12:30/13:00 예약, 라벨 5개 적용)",
+      "tistory": {
+        "P1": "https://kkhland.tistory.com/entry/2026-9월-고3-영어-모의고사-듣기-해설",
+        "P2": "https://kkhland.tistory.com/entry/2026-9월-고3-영어-모의고사-독해-18-30-해설",
+        "P3": "https://kkhland.tistory.com/entry/2026-9월-고3-영어-모의고사-독해-31-45-해설"
+      },
+      "tistory_date": "2026-11-30 (12:00/12:30/13:00 예약)"
+    },
+    {
+      "code": "10g1",
+      "name": "10월 고1",
+      "done": false
+    },
+    {
+      "code": "10g2",
+      "name": "10월 고2",
+      "done": false
+    },
+    {
+      "code": "10g3",
+      "name": "10월 고3",
+      "done": false
+    }
+  ],
+  "specials": [
+    {
+      "code": "suneung2027",
+      "name": "2027 수능 특별판",
+      "done": true,
+      "date": "2026-11-19",
+      "tistory": "https://kkhland.tistory.com/entry/2027-수능-영어-빠른-정답-총평",
+      "blogspot": [
+        "https://kkhnote.blogspot.com/2026/11/suneung-2027-imp.html",
+        "https://kkhnote.blogspot.com/2026/11/suneung-2027-blank.html",
+        "https://kkhnote.blogspot.com/2026/11/suneung-2027-order.html"
+      ],
+      "tistory_full": [
+        "https://kkhland.tistory.com/entry/2027-수능-영어-듣기-해설",
+        "https://kkhland.tistory.com/entry/2027-수능-영어-독해-18-30-해설",
+        "https://kkhland.tistory.com/entry/2027-수능-영어-독해-31-45-해설"
+      ]
+    }
+  ],
+  "note_blogspot_permalink": "맞춤 퍼머링크는 두 번째 글부터 숨은 이전 입력칸이 남아 적용 안 되는 일이 있음 → 게시 후 피드(/feeds/posts/default?alt=json)로 실제 주소를 확인하고, 시리즈 링크는 실제 주소로 넣을 것."
 }

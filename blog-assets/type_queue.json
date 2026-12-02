@@ -1,0 +1,993 @@
+{
+ "decided": "2026-12-03",
+ "blog": "kkhland.tistory.com 새 카테고리 '유형별 모의고사'",
+ "order": "고3 → 고2 → 고1",
+ "per_day": "3편 12:00/12:30/13:00 (티스토리 하루 5편 상한 유지)",
+ "post_format": "유형 소개·풀이 전략 → 회차별 문항(해설지 캡처+정답 근거+함정) → 2026학년도 출제 패턴 표 → 회차 해설 내부 링크",
+ "queue": [
+  {
+   "code": "g3-purpose",
+   "grade": "고3",
+   "type": "목적",
+   "items": [
+    18
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-mood",
+   "grade": "고3",
+   "type": "심경 변화",
+   "items": [
+    19
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-claim",
+   "grade": "고3",
+   "type": "주장",
+   "items": [
+    20
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-implication",
+   "grade": "고3",
+   "type": "함축 의미",
+   "items": [
+    21
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-gist",
+   "grade": "고3",
+   "type": "요지",
+   "items": [
+    22
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-topic",
+   "grade": "고3",
+   "type": "주제",
+   "items": [
+    23
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-title",
+   "grade": "고3",
+   "type": "제목",
+   "items": [
+    24
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-chart",
+   "grade": "고3",
+   "type": "도표",
+   "items": [
+    25
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-content",
+   "grade": "고3",
+   "type": "내용 일치",
+   "items": [
+    26
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-notice",
+   "grade": "고3",
+   "type": "안내문",
+   "items": [
+    27,
+    28
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-grammar",
+   "grade": "고3",
+   "type": "어법",
+   "items": [
+    29
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-vocab",
+   "grade": "고3",
+   "type": "어휘",
+   "items": [
+    30
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-blank1",
+   "grade": "고3",
+   "type": "빈칸 추론 ①",
+   "items": [
+    31,
+    32
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-blank2",
+   "grade": "고3",
+   "type": "빈칸 추론 ②",
+   "items": [
+    33,
+    34
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-irrelevant",
+   "grade": "고3",
+   "type": "무관한 문장",
+   "items": [
+    35
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-order",
+   "grade": "고3",
+   "type": "글의 순서",
+   "items": [
+    36,
+    37
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-insert",
+   "grade": "고3",
+   "type": "문장 삽입",
+   "items": [
+    38,
+    39
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-summary",
+   "grade": "고3",
+   "type": "요약문",
+   "items": [
+    40
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-long1",
+   "grade": "고3",
+   "type": "장문 독해 (제목·어휘)",
+   "items": [
+    41,
+    42
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g3-long2",
+   "grade": "고3",
+   "type": "장문 독해 (순서·지칭·내용)",
+   "items": [
+    43,
+    44,
+    45
+   ],
+   "rounds": [
+    "0324g3",
+    "05g3",
+    "06g3",
+    "07g3",
+    "09g3",
+    "10g3",
+    "suneung2027"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-purpose",
+   "grade": "고2",
+   "type": "목적",
+   "items": [
+    18
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-mood",
+   "grade": "고2",
+   "type": "심경 변화",
+   "items": [
+    19
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-claim",
+   "grade": "고2",
+   "type": "주장",
+   "items": [
+    20
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-implication",
+   "grade": "고2",
+   "type": "함축 의미",
+   "items": [
+    21
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-gist",
+   "grade": "고2",
+   "type": "요지",
+   "items": [
+    22
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-topic",
+   "grade": "고2",
+   "type": "주제",
+   "items": [
+    23
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-title",
+   "grade": "고2",
+   "type": "제목",
+   "items": [
+    24
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-chart",
+   "grade": "고2",
+   "type": "도표",
+   "items": [
+    25
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-content",
+   "grade": "고2",
+   "type": "내용 일치",
+   "items": [
+    26
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-notice",
+   "grade": "고2",
+   "type": "안내문",
+   "items": [
+    27,
+    28
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-grammar",
+   "grade": "고2",
+   "type": "어법",
+   "items": [
+    29
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-vocab",
+   "grade": "고2",
+   "type": "어휘",
+   "items": [
+    30
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-blank1",
+   "grade": "고2",
+   "type": "빈칸 추론 ①",
+   "items": [
+    31,
+    32
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-blank2",
+   "grade": "고2",
+   "type": "빈칸 추론 ②",
+   "items": [
+    33,
+    34
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-irrelevant",
+   "grade": "고2",
+   "type": "무관한 문장",
+   "items": [
+    35
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-order",
+   "grade": "고2",
+   "type": "글의 순서",
+   "items": [
+    36,
+    37
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-insert",
+   "grade": "고2",
+   "type": "문장 삽입",
+   "items": [
+    38,
+    39
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-summary",
+   "grade": "고2",
+   "type": "요약문",
+   "items": [
+    40
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-long1",
+   "grade": "고2",
+   "type": "장문 독해 (제목·어휘)",
+   "items": [
+    41,
+    42
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g2-long2",
+   "grade": "고2",
+   "type": "장문 독해 (순서·지칭·내용)",
+   "items": [
+    43,
+    44,
+    45
+   ],
+   "rounds": [
+    "0324g2",
+    "06g2",
+    "09g2",
+    "10g2"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-purpose",
+   "grade": "고1",
+   "type": "목적",
+   "items": [
+    18
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-mood",
+   "grade": "고1",
+   "type": "심경 변화",
+   "items": [
+    19
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-claim",
+   "grade": "고1",
+   "type": "주장",
+   "items": [
+    20
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-implication",
+   "grade": "고1",
+   "type": "함축 의미",
+   "items": [
+    21
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-gist",
+   "grade": "고1",
+   "type": "요지",
+   "items": [
+    22
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-topic",
+   "grade": "고1",
+   "type": "주제",
+   "items": [
+    23
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-title",
+   "grade": "고1",
+   "type": "제목",
+   "items": [
+    24
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-chart",
+   "grade": "고1",
+   "type": "도표",
+   "items": [
+    25
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-content",
+   "grade": "고1",
+   "type": "내용 일치",
+   "items": [
+    26
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-notice",
+   "grade": "고1",
+   "type": "안내문",
+   "items": [
+    27,
+    28
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-grammar",
+   "grade": "고1",
+   "type": "어법",
+   "items": [
+    29
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-vocab",
+   "grade": "고1",
+   "type": "어휘",
+   "items": [
+    30
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-blank1",
+   "grade": "고1",
+   "type": "빈칸 추론 ①",
+   "items": [
+    31,
+    32
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-blank2",
+   "grade": "고1",
+   "type": "빈칸 추론 ②",
+   "items": [
+    33,
+    34
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-irrelevant",
+   "grade": "고1",
+   "type": "무관한 문장",
+   "items": [
+    35
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-order",
+   "grade": "고1",
+   "type": "글의 순서",
+   "items": [
+    36,
+    37
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-insert",
+   "grade": "고1",
+   "type": "문장 삽입",
+   "items": [
+    38,
+    39
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-summary",
+   "grade": "고1",
+   "type": "요약문",
+   "items": [
+    40
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-long1",
+   "grade": "고1",
+   "type": "장문 독해 (제목·어휘)",
+   "items": [
+    41,
+    42
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  },
+  {
+   "code": "g1-long2",
+   "grade": "고1",
+   "type": "장문 독해 (순서·지칭·내용)",
+   "items": [
+    43,
+    44,
+    45
+   ],
+   "rounds": [
+    "0324g1",
+    "06g1",
+    "09g1",
+    "10g1"
+   ],
+   "done": false
+  }
+ ]
+}

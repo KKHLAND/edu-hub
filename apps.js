@@ -21,7 +21,7 @@ const APPS = [
     desc: "교과별 교수학습 및 평가 운영 계획서를 양식에 맞춰 생성합니다.",
     tags: ["평가계획", "교수학습", "교육과정"],
     author: MY_NAME,
-    url: "https://teaching-plan.ai.studio/",
+    url: "https://teaching-plan-phi.vercel.app",
   },
 
   // ---------- 문항 출제 ----------
@@ -34,7 +34,7 @@ const APPS = [
     desc: "수업 자료를 바탕으로 과목에 상관없이 문항을 생성하는 AI 문항 생성기입니다.",
     tags: ["문항출제", "자료기반", "전과목"],
     author: MY_NAME,
-    url: "https://item-gen.ai.studio/",
+    url: "https://item-gen-theta.vercel.app",
   },
 
   // ---------- 출제 문항 검토 ----------
@@ -47,7 +47,7 @@ const APPS = [
     desc: "Gemini로 시험 문항의 오류, 난이도, 변별도 등을 분석·평가하는 출제 문항 점검 시스템입니다.",
     tags: ["문항점검", "난이도", "변별도", "Gemini"],
     author: MY_NAME,
-    url: "https://item-analyser.ai.studio/",
+    url: "https://item-analyzer-two.vercel.app",
   },
 
   // ---------- 분할 점수 시뮬레이터 ----------
@@ -60,7 +60,7 @@ const APPS = [
     desc: "고등학교 문항정보표, 지필평가 등의 데이터를 바탕으로 수정 에벨(Modified Ebel) 방식을 적용해 성취수준별 분할점수를 산출합니다.",
     tags: ["분할점수", "Ebel", "성취수준", "문항정보표"],
     author: MY_NAME,
-    url: "https://cut-score-simulator.ai.studio/",
+    url: "https://cut-score-simulator-sigma.vercel.app",
   },
 
   // ---------- 평가 및 채점 ----------
@@ -73,7 +73,7 @@ const APPS = [
     desc: "손글씨 답안지(PDF)를 스캔해 올리고 채점기준표(PDF/엑셀/텍스트)와 학생 명렬표를 제공하면 AI가 정교하게 자동 채점합니다.",
     tags: ["서논술형", "손글씨", "AI채점", "명렬표"],
     author: MY_NAME,
-    url: "https://essay-greder.ai.studio/",
+    url: "https://essay-grader-iota.vercel.app",
   },
 
   // ---------- 생기부 과세특 ----------
@@ -86,7 +86,7 @@ const APPS = [
     desc: "학생 활동 기록을 바탕으로 과목별 세부능력 및 특기사항 등 생기부 관련 자료를 500자 분량으로 생성합니다.",
     tags: ["세특", "생기부", "500자"],
     author: MY_NAME,
-    url: "https://report-gen500.ai.studio/",
+    url: "https://report-gen500.vercel.app",
   },
   {
     id: "record-250",
@@ -97,7 +97,7 @@ const APPS = [
     desc: "학생 활동 기록을 바탕으로 과목별 세부능력 및 특기사항 등 생기부 관련 자료를 250자 분량으로 생성합니다.",
     tags: ["세특", "생기부", "250자"],
     author: MY_NAME,
-    url: "https://report-gen250.ai.studio/",
+    url: "https://report-gen250.vercel.app",
   },
   {
     id: "record-mate",
@@ -108,7 +108,7 @@ const APPS = [
     desc: "AI 기반 맞춤법 검사와 생기부 바이트 계산으로 생기부 글쓰기를 다듬어 줍니다.",
     tags: ["생기부", "맞춤법", "바이트계산"],
     author: MY_NAME,
-    url: "https://style-rewriting.ai.studio/",
+    url: "https://style-rewriting.vercel.app",
   },
   {
     id: "worksheet-typer",
@@ -119,7 +119,7 @@ const APPS = [
     desc: "PDF 손글씨 활동지와 음성을 텍스트로 옮기고 분석해 생활기록부 기재용으로 요약해 줍니다.",
     tags: ["손글씨", "음성", "활동지", "요약", "생기부"],
     author: MY_NAME,
-    url: "https://handwrting-summarizer.ai.studio/",
+    url: "https://handwrting-voice-summarizer.vercel.app",
   },
   {
     id: "handwriting-summarizer",
@@ -130,7 +130,7 @@ const APPS = [
     desc: "학번·이름이 적힌 손글씨 활동지(PDF)를 올리면 학생별로 내용을 읽어 생기부 기재용으로 요약하고, 클립보드 복사나 엑셀로 내려받을 수 있습니다. (명렬표를 올리면 학번·이름 매칭 보정)",
     tags: ["손글씨", "활동지", "요약", "생기부", "엑셀"],
     author: MY_NAME,
-    url: "https://handwriting-summarizer.ai.studio/",
+    url: "https://handwriting-summarizer.vercel.app",
   },
   {
     id: "interview-questions",
@@ -141,12 +141,12 @@ const APPS = [
     desc: "학생부에 기록된 활동명과 지원 분야를 입력하면 학업·탐구·공동체·성찰 역량 평가를 위한 면접 문항과 평가 기준을 만들어 줍니다.",
     tags: ["학생부", "면접", "탐구", "진로"],
     author: MY_NAME,
-    url: "https://interview-gen.ai.studio/",
+    url: "https://interview-question-gen-five.vercel.app",
   },
   {
     id: "interview-lab",
     needsKey: true,
-    name: "생기부 면접 Lab",
+    name: "생기부 점검·면접 Lab",
     category: "record",
     emoji: "🎯",
     desc: "학교생활기록부 PDF를 올리고 대학·학과를 고르면 입학사정관 시점의 생기부 리뷰, 맞춤 면접 질문·모범 답변·꼬리질문을 만들고 타이머·음성 답변으로 실전 연습까지 할 수 있습니다. (인적사항은 읽지 않음)",
@@ -165,7 +165,7 @@ const APPS = [
     desc: "수업 자료·학습지·판서 사진·손글씨 필기·PDF·hwpx를 올리면 내용은 그대로 두고 제목·문단·표로 정리해 2단/1단 학습지 양식의 hwpx와 PDF로 만들어 줍니다.",
     tags: ["학습자료", "학습지", "hwpx", "손글씨"],
     author: MY_NAME,
-    url: "https://auto-typer.ai.studio/",
+    url: "https://auto-transition.vercel.app",
   },
   {
     id: "slide-script",
@@ -176,7 +176,7 @@ const APPS = [
     desc: "슬라이드(PDF/PPTX)를 올리면 슬라이드마다 영상용 내레이션 대본을 만들고, 원하는 목소리로 바로 미리 들어볼 수 있습니다.",
     tags: ["슬라이드", "대본", "내레이션", "영상"],
     author: MY_NAME,
-    url: "https://slide-script-gen.ai.studio/",
+    url: "https://slide-script-gen.vercel.app",
   },
   {
     id: "handwriting-ocr",
@@ -187,7 +187,7 @@ const APPS = [
     desc: "손글씨 사진·스캔본·PDF를 올리면 문맥까지 고려해 손글씨를 판독하고, 마크다운 텍스트나 시험지·활동지 양식의 hwpx 문서로 내보내 줍니다.",
     tags: ["OCR", "손글씨", "hwpx", "활동지"],
     author: MY_NAME,
-    url: "https://handwriting-ocr-studio.ai.studio/",
+    url: "https://handwriting-ocr-studio.vercel.app",
   },
   {
     id: "data-transition",
@@ -198,7 +198,7 @@ const APPS = [
     desc: "변환하고 싶은 데이터를 올리면 AI가 내용을 정리해 마크다운(MD)이나 JSON 형식으로 바꿔 줍니다.",
     tags: ["데이터변환", "마크다운", "JSON", "AI"],
     author: MY_NAME,
-    url: "https://data-transition.ai.studio/",
+    url: "https://data-transition.vercel.app",
   },
 
   // ==================== 키 없이 바로 사용 ====================

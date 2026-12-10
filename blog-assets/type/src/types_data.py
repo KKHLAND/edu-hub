@@ -401,3 +401,92 @@ T['irrelevant'] = dict(
              '<b>함정 방식</b>: 정답 문장은 바로 앞 문장의 단어를 이어받아 자연스러워 보였습니다(수능 social media, 6월 몸집·BMI, 9월 관광객·축제). 단어가 아니라 <b>화제의 초점</b>이 바뀌었는지를 봐야 합니다.',
              '<b>초점 이동 유형</b>: 설명 → 치료·해결책(10월 반복 연습 치료), 설명 → 다른 대상(5월 완제품 재료, 수능 콘텐츠 다양성), 이상형 설명 → 실제 행동(7월 사회적 가치 의존)으로 바뀐 문장이 정답이었습니다.']
 )
+
+T['order'] = dict(
+    name='글의 순서', items=[36, 37], color='#1a5276', sub='(A)(B)(C) 첫 문장의 연결어·지시어로 앞 단락 찾기',
+    slug='2026-고3-영어-글의-순서-36-37번-유형-기출-해설',
+    tags=['고3 영어 36번 37번', '글의 순서 유형', '영어 순서 배열', '고3 모의고사 기출', '수능 영어 유형별', '고3 영어 유형별 해설'],
+    intro='36·37번은 주어진 글 뒤에 (A)(B)(C)를 알맞은 순서로 배열하는 문항입니다. 7회 14문항 중 5문항이 3점이었고, 특히 37번은 3월·6월·7월·9월 네 번이나 3점이었습니다.',
+    what='글의 순서는 세 단락의 <b>첫 문장</b>에 있는 연결어(however, also, For instance)와 지시어(this, these, such, the latter)를 단서로 앞 단락을 찾는 유형입니다. 내용을 다 이해하지 못해도 <b>“무엇을 받는 말인가”</b>를 따라가면 순서가 정해집니다.',
+    steps=['주어진 글의 마지막 문장을 읽고, 바로 이어질 내용(예시, 반론, 원인)을 예상합니다.',
+           '(A)(B)(C) 첫 문장에서 <b>지시어·연결어</b>에 표시합니다. also·however·For instance가 있는 단락은 맨 앞에 오기 어렵고, 그 말이 가리키는 단락 바로 뒤에 놓입니다.',
+           '확실한 연결 하나(예: (C)의 This structure ← (A))로 두 단락을 먼저 묶고, 남은 한 단락의 위치를 정합니다. 마지막에 처음부터 끝까지 이어 읽어 확인합니다.'],
+    data=_merge(
+        D(36, {
+            '0324g3': '(C) 끝없는 물음 → (A) 숙고를 멈추는 말 → (B) 예',
+            '05g3': '(B) 개인적 측면 → (C) Relational autonomy, however → (A) the latter',
+            '06g3': '(C) 구조적 방어 → (B) 이웃에 신호 → (A) The back-and-forth',
+            '07g3': '(C) 표면적 대 부피 → (B) 배설 습관 → (A) Their plumbing',
+            '09g3': '(B) That’s a signal → (C) Such mixed signals → (A)',
+            '10g3': '(C) 감각 수용체 없음 → (A) 추론 → (B) 반론에 However',
+            'sn27': '(B) It would also → (A) Globally, however → (C) 2,000종'},
+            ('②', '주어진 글은 곤충이 사라지면 야생 동물에게만 재앙이 아니라고 하므로, <b>It would also have direct consequences for the human food supply</b>로 시작하는 (B)가 먼저 옵니다. (B)는 유럽·북미인이 곤충 먹기를 꺼린다고 하고, (A)가 <b>Globally, however</b> 세계적으로는 곤충 섭취가 일반적이라고 반전합니다. (C)는 2,000종이라는 구체적 예로 (A)를 뒷받침합니다 → (B)-(A)-(C).')),
+        D(37, {
+            '0324g3': '(B) 어디로도 아님 → (A) 시공간 구조 → (C) This structure',
+            '05g3': '(B) Despite these requirements → (A) → (C) To do this',
+            '06g3': '(C) In saying that → (A) By extension → (B) also',
+            '07g3': '(B) 다양한 기술 필수 → (A) these tools → (C) 위성',
+            '09g3': '(C) 강마다 적응 → (A) But whatever → (B) And',
+            '10g3': '(C) For instance → (B) The fact that a pistol → (A) Moreover',
+            'sn27': '(C) they = 수집품 → (A) this domain of hidden meaning → (B)'},
+            ('④', '주어진 글의 the collections를 (C)의 <b>they</b>가 받아, 수집품이 수집가의 부와 인지적 능력을 보여 주었고 우주의 비밀에 대한 접근성을 입증했다고 합니다. (A)의 <b>this domain of hidden meaning</b>은 (C)의 the secrets of the universe를 가리킵니다. (B)는 <b>Although</b> 근대 박물관으로 진화했어도 지식·소유와 지위의 관계를 표현한다며 마무리합니다 → (C)-(A)-(B).'))),
+    pattern=['<b>시작 단락</b>: 14문항 중 (C)로 시작하는 정답이 8회, (B)로 시작하는 정답이 6회였고 (A)로 시작한 경우는 없었습니다. (A)가 첫 단락으로 매력적으로 보여도 지시어부터 다시 확인하세요.',
+             '<b>결정적 단서</b>: the latter(5월), Such mixed signals(9월), The fact that a pistol is used(10월), this domain of hidden meaning(수능 37번)처럼 <b>앞 단락의 내용을 통째로 받는 명사구</b>가 가장 확실한 연결 고리였습니다.',
+             '<b>배점</b>: 36번은 10월만, 37번은 3월·6월·7월·9월이 3점이었습니다. 수능은 두 문항 모두 2점이었지만 37번 박물관 지문은 추상어가 많아 지시어 추적이 필요했습니다.']
+)
+
+T['insert'] = dict(
+    name='문장 삽입', items=[38, 39], color='#117864', sub='주어진 문장의 연결어·지시어 + 들어갈 자리의 “논리적 빈틈”',
+    slug='2026-고3-영어-문장-삽입-38-39번-유형-기출-해설',
+    tags=['고3 영어 38번 39번', '문장 삽입 유형', '영어 문장 넣기', '고3 모의고사 기출', '수능 영어 유형별', '고3 영어 유형별 해설'],
+    intro='38·39번은 주어진 문장이 들어갈 위치를 고르는 문항입니다. 39번은 5월·6월·7월·9월·수능까지 7회 중 5회가 3점이었고, 독해 후반부 시간 관리를 좌우하는 문항입니다.',
+    what='문장 삽입은 주어진 문장의 <b>연결어(But, However, Nonetheless, also)</b>와 <b>지시어(such, these, this)</b>가 무엇을 받는지 찾고, 본문에서 <b>앞뒤 연결이 끊긴 곳(논리적 빈틈)</b>을 찾는 유형입니다. 정답 자리 바로 뒤 문장은 주어진 문장을 받는 말로 시작하는 경우가 많습니다.',
+    steps=['주어진 문장에서 연결어·지시어·대명사에 표시하고, 이 문장 <b>앞에 와야 할 내용</b>과 <b>뒤에 올 내용</b>을 예상합니다.',
+           '본문을 읽으며 <b>갑자기 화제가 바뀌거나, 지시어가 가리킬 대상이 없는 곳</b>(빈틈)을 찾습니다. 예: These conventional means(수능 39번)처럼 앞에 없는 대상을 받는 문장.',
+           '그 자리에 주어진 문장을 넣고 앞뒤를 이어 읽어, 지시어와 연결어가 모두 자연스러운지 확인합니다.'],
+    data=_merge(
+        D(38, {
+            '0324g3': 'such choices ← 완료/진행 선택, 뒤 Instead',
+            '05g3': 'For example 영어 eleven → 뒤 However, in Chinese',
+            '06g3': '문제(와류) → To minimize vortex shedding → 해결책',
+            '07g3': '긍정적 효과 → But 최악의 해결책',
+            '09g3': '시민 과학 → 시민 참여는 정부를 도움 → Examples',
+            '10g3': '복제 오류 → 더 잘·더 못 적응 → The former … the latter',
+            'sn27': 'That function is still a mystery → 휴식일 뿐이라 하면 좋겠지만'},
+            ('③', '② 뒤 <b>That function is still a mystery</b>(수면의 기능은 여전히 미스터리)에 이어, 주어진 문장이 “수면이 그저 몸이 쉬는 시간이라고 말할 수 있으면 좋겠지만 그것도 옳지 않다”고 말합니다. ③ 뒤는 해먹에서 하루 종일 쉬어도 20시간 뒤에는 잠을 자야 한다는 <b>근거</b>입니다. 휴식만으로는 수면을 대신할 수 없다는 예이므로 주어진 문장은 ③에 들어갑니다.')),
+        D(39, {
+            '0324g3': '개방성 지향 → Nonetheless 외부인에겐 이해 안 됨',
+            '05g3': '구멍 난 호스 → 구멍을 막으면 → The brain accomplishes this',
+            '06g3': 'also 팔레트 다양화 → Here the lexicon',
+            '07g3': '원주민의 긴 기억 → 우리는 짧은 주의 → this blinds us',
+            '09g3': '선율에 집중 → However 다양성 필요',
+            '10g3': '경계 흐릿 → But 과학적 진리만? → Rather, they',
+            'sn27': 'These conventional means → All these mechanisms → However, globalization'},
+            ('④', '③ 뒤 문장이 전통적 수단(지리적 거리와 운송비, 소비자의 비교 능력 한계, 규제된 활동)을 나열하고, 주어진 문장 <b>All these mechanisms</b>가 이를 받아 “이 모든 장치가 경쟁을 줄여 최고의 제품이 아니어도 살아남게 한다”고 정리합니다. ④ 뒤 <b>However, globalization … weaken the effectiveness of those conventional means</b>가 그 효과를 뒤집으므로 ④가 정답입니다.'), snpt3=True)),
+    pattern=['<b>단서의 종류</b>: 연결어 단서(3월 Nonetheless, 7월 But, 9월 However, 10월 But), 지시어 단서(3월 such choices, 수능 All these mechanisms), <b>뒤 문장이 주어진 문장을 받는 경우</b>(5월 The brain accomplishes this, 10월 The former … the latter, 6월 Here the lexicon)가 고르게 나왔습니다.',
+             '<b>정답 위치</b>: ③이 6회로 가장 많았고, ⑤가 3회(3월 39번, 9월·10월 38번), ②·④가 각각 2~3회였습니다. ①은 한 번도 정답이 아니었습니다.',
+             '<b>배점</b>: 39번은 3월·10월을 뺀 5회가 3점, 38번은 10월만 3점이었습니다. 3점 문항은 주어진 문장 자체에 연결어가 없거나(수능 39번), 정답 자리 뒤 문장의 지시어가 핵심 단서였습니다.']
+)
+
+T['summary'] = dict(
+    name='요약문 완성', items=[40], color='#9a7d0a', sub='요약문을 먼저 읽고, 본문의 같은 뜻 단어로 (A)(B) 채우기',
+    slug='2026-고3-영어-요약문-40번-유형-기출-해설',
+    tags=['고3 영어 40번', '요약문 완성 유형', '영어 요약 문제', '고3 모의고사 기출', '수능 영어 유형별', '고3 영어 유형별 해설'],
+    intro='40번은 글 전체를 한 문장으로 요약하고 빈칸 (A)(B)에 들어갈 단어 쌍을 고르는 문항입니다. 7회 중 10월 한 번만 3점이었고, 요약문을 먼저 읽으면 시간을 크게 줄일 수 있습니다.',
+    what='요약문 완성은 본문의 핵심 내용이 담긴 <b>요약문의 빈칸 두 개</b>를 채우는 유형입니다. 정답 단어는 본문에 그대로 나오지 않고 <b>같은 뜻의 다른 말</b>(재진술)로 바뀌어 나옵니다. 예: respond immediately → instantly, improving attitude → cultivate.',
+    steps=['<b>요약문을 먼저</b> 읽고, (A)(B)가 각각 무엇에 대한 말인지(무엇을 하는지, 무엇의 결과인지) 파악합니다.',
+           '본문에서 요약문의 각 부분과 같은 내용을 찾아 <b>근거 문장</b>에 표시합니다. 연구·실험 글은 결과 문장, 주장 글은 결론 문장이 근거입니다.',
+           '(A)부터 맞는 선택지를 추린 뒤 (B)로 확정합니다. 한쪽만 맞는 선택지(예: (A)는 맞고 (B)는 반대)가 함정입니다.'],
+    data=D(40, {
+        '0324g3': '노년기 목표 성숙 → coordinate, favorable',
+        '05g3': '휴식 집단이 더 만족 → content, blocked',
+        '06g3': '돈 되는 질병 집중 → disregard, underserved',
+        '07g3': 'respond immediately → engagement, instantly',
+        '09g3': '많은 빛 → 선택적 가시성 → maximizing, strategic',
+        '10g3': 'without even thinking → unconsciously, strengthens',
+        'sn27': '태도를 개선해 장기 매출, 탐색적 구매 → cultivate, trials'},
+        ('②', '광고의 가치는 <b>improving the consumer’s attitude towards brands</b>에 있고, 광고는 <b>an exploratory purchase of the brand</b>(시험 삼아 하는 구매) 가능성을 높인다고 합니다. 태도를 개선하는 것 = (A) <b>cultivate</b>(함양하다), 탐색적 구매 = (B) <b>trials</b>(시도)입니다(②). ④ manipulate(조작하다)는 부정적 어감이라 글의 방향과 맞지 않습니다.')),
+    pattern=['<b>재진술 방식</b>: 7회 모두 정답 단어가 본문에 그대로 나오지 않았습니다(immediately → instantly, without even thinking → unconsciously, exploratory purchase → trials). 본문 단어와 <b>뜻이 같은</b> 선택지를 고르는 연습이 핵심입니다.',
+             '<b>글감</b>: 심리·행동(3월 노년기 목표, 5월 휴식, 10월 사회 규범), 사회·경제(6월 제약 산업, 수능 광고), 미디어·디자인(7월 피드백, 9월 조명)이 나왔습니다.',
+             '<b>정답 번호와 배점</b>: ①·②가 각각 3회, ⑤가 1회였습니다. 10월만 3점이었고, 수능은 2점이었지만 (A)에서 cultivate와 manipulate를 가르는 어감 판단이 필요했습니다.']
+)

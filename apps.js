@@ -49,6 +49,17 @@ const APPS = [
     author: MY_NAME,
     url: "https://item-analyzer-two.vercel.app",
   },
+  {
+    id: "multi-inspection",
+    needsKey: true,
+    name: "출제 문항 다중 점검",
+    category: "review",
+    emoji: "🧐",
+    desc: "출제한 시험 문항을 여러 관점에서 한 번에 점검해 오류와 개선할 점을 찾아 줍니다.",
+    tags: ["문항점검", "다중점검", "검토"],
+    author: MY_NAME,
+    url: "https://multi-inspection.vercel.app",
+  },
 
   // ---------- 분할 점수 시뮬레이터 ----------
   {

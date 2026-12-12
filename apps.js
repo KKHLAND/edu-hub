@@ -2,7 +2,7 @@
 // 새 앱을 추가하려면 아래 배열에 객체 하나를 추가하세요.
 // needsKey: true = Gemini API 키가 있어야 쓸 수 있는 앱 / false = 키 없이 바로 쓰는 앱
 // category: plan(평가 계획) | exam(문항 출제) | review(출제 문항 검토) | cutoff(분할 점수 시뮬레이터)
-//         | grading(평가 및 채점) | analysis(성적 분석) | record(생기부 과세특) | tools(기타 도구)
+//         | grading(평가 및 채점) | analysis(성적 분석) | record(생기부 관련) | tools(기타 도구)
 //   화면에는 아래 CATEGORIES에 적힌 순서대로 분류가 나오고, 앱도 그 순서로 정렬됩니다.
 // author: 제작자 이름 — 다른 선생님 앱을 올릴 때 그 선생님 이름으로 적어 주세요.
 // url: 실제 앱 주소로 바꿔 주세요. ("#"이면 아직 연결 전)
@@ -49,17 +49,6 @@ const APPS = [
     author: MY_NAME,
     url: "https://item-analyzer-two.vercel.app",
   },
-  {
-    id: "multi-inspection",
-    needsKey: true,
-    name: "출제 문항 다중 점검",
-    category: "review",
-    emoji: "🧐",
-    desc: "출제한 시험 문항을 여러 관점에서 한 번에 점검해 오류와 개선할 점을 찾아 줍니다.",
-    tags: ["문항점검", "다중점검", "검토"],
-    author: MY_NAME,
-    url: "https://multi-inspection.vercel.app",
-  },
 
   // ---------- 분할 점수 시뮬레이터 ----------
   {
@@ -87,7 +76,7 @@ const APPS = [
     url: "https://essay-grader-iota.vercel.app",
   },
 
-  // ---------- 생기부 과세특 ----------
+  // ---------- 생기부 관련 ----------
   {
     id: "record-500",
     needsKey: true,
@@ -165,6 +154,17 @@ const APPS = [
     author: MY_NAME,
     url: "https://interview-gen-sigma.vercel.app",
   },
+  {
+    id: "multi-inspection",
+    needsKey: true,
+    name: "생기부 다중 점검 Lab",
+    category: "record",
+    emoji: "🗂️",
+    desc: "담임 선생님이 학급 학생들의 생기부 PDF(파일명은 학생 번호)를 한 번에 올려 2026 기재요령 규칙 점검과 Gemini AI 정밀 점검을 하고, 학급 요약표·통합 엑셀·인쇄 리포트로 정리합니다. (규칙 점검은 키 없이 가능, 인적사항은 읽지 않음)",
+    tags: ["생기부점검", "기재요령", "담임", "학급일괄", "엑셀"],
+    author: MY_NAME,
+    url: "https://multi-inspection.vercel.app",
+  },
 
   // ---------- 기타 도구 ----------
   {
@@ -240,7 +240,7 @@ const APPS = [
     url: "https://grade5.vercel.app",
   },
 
-  // ---------- 생기부 과세특 ----------
+  // ---------- 생기부 관련 ----------
   {
     id: "report-gen",
     needsKey: false,
@@ -375,6 +375,6 @@ const CATEGORIES = {
   cutoff: { label: "분할 점수 시뮬레이터", short: "분할 점수", hint: "성취도 분할 점수 산출", color: "teal" },
   grading: { label: "평가 및 채점", short: "평가·채점", hint: "서술형·수행평가 채점", color: "pink" },
   analysis: { label: "성적 분석", short: "성적 분석", hint: "NEIS 성적 분석, 통계", color: "purple" },
-  record: { label: "생기부 과세특", short: "과세특", hint: "세특 작성, 리포트", color: "green" },
+  record: { label: "생기부 관련", short: "생기부", hint: "세특 작성, 생기부 점검, 리포트", color: "green" },
   tools: { label: "기타 도구", short: "기타 도구", hint: "학습자료 제작, 업무 도구", color: "slate" },
 };

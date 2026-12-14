@@ -387,7 +387,9 @@
     "10g3",
     "suneung2027"
    ],
-   "done": false
+   "done": true,
+   "url": "https://kkhland.tistory.com/entry/2026-고3-영어-장문-독해-41-42번-유형-기출-해설",
+   "published": "2026-12-14 12:00"
   },
   {
    "code": "g3-long2",
@@ -407,7 +409,9 @@
     "10g3",
     "suneung2027"
    ],
-   "done": false
+   "done": true,
+   "url": "https://kkhland.tistory.com/entry/2026-고3-영어-장문-독해-43-45번-유형-기출-해설",
+   "published": "2026-12-14 12:30"
   },
   {
    "code": "g2-purpose",
@@ -422,7 +426,9 @@
     "09g2",
     "10g2"
    ],
-   "done": false
+   "done": true,
+   "url": "https://kkhland.tistory.com/entry/2026-고2-영어-글의-목적-18번-유형-기출-해설",
+   "published": "2026-12-14 13:00"
   },
   {
    "code": "g2-mood",
@@ -1025,5 +1031,6 @@
    ],
    "done": false
   }
- ]
+ ],
+ "category_name": "유형별 모의고사 해설 (12/14 확인, 사용자가 이름 변경)"
 }

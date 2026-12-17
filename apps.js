@@ -36,6 +36,17 @@ const APPS = [
     author: MY_NAME,
     url: "https://item-gen-theta.vercel.app",
   },
+  {
+    id: "twin-item",
+    needsKey: true,
+    name: "트윈아이템 (쌍둥이 문항 출제)",
+    category: "exam",
+    emoji: "👯",
+    desc: "PDF·이미지 시험지의 글자와 수식을 OCR로 읽어 웹에서 바로 편집하고, 난이도·변형 강도별 쌍둥이(유사) 문항과 정답·단계별 해설을 만들어 한글·Word 시험지로 내보냅니다.",
+    tags: ["쌍둥이문항", "유사문항", "OCR", "수식", "해설"],
+    author: MY_NAME,
+    url: "https://twin-item.vercel.app",
+  },
 
   // ---------- 출제 문항 검토 ----------
   {

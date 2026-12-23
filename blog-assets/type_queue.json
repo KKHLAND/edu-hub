@@ -791,7 +791,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "draft": "2026-12-24 티스토리 임시저장 (미발행, 대표이미지·URL·예약은 발행 때 설정). 생성물 type/g1_d02 @5cdefcc"
   },
   {
    "code": "g1-claim",
@@ -806,7 +807,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "draft": "2026-12-24 티스토리 임시저장 (미발행, 대표이미지·URL·예약은 발행 때 설정). 생성물 type/g1_d02 @5cdefcc"
   },
   {
    "code": "g1-implication",

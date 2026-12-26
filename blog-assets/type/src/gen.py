@@ -1,3 +1,4 @@
+import os
 # 학년별·유형별 모의고사 해설 생성기
 # 사용: python3 gen.py <day_folder> <type_key> <type_key> <type_key>
 import json, os, shutil, sys, importlib.util, asyncio
@@ -98,9 +99,9 @@ async def thumbs(out, lst):
 background:#fbfaf6;font-family:'Noto Sans CJK KR';padding:66px 80px;position:relative;border-top:18px solid {c}">
 <div style="font-size:34px;color:#555;font-weight:500">2026학년도 {DESC[grade][2]}</div>
 <div style="font-size:86px;font-weight:900;margin-top:24px;color:#111;line-height:1.1">{grade} 영어 유형별 해설</div>
-<div style="font-size:116px;font-weight:900;color:{c};margin-top:14px;line-height:1.1">{T['name']} <span style="font-size:64px">({num}번)</span></div>
+<div style="font-size:{116 if len(T['name'])<=9 else 84}px;font-weight:900;color:{c};margin-top:14px;line-height:1.1">{T['name']} <span style="font-size:64px;white-space:nowrap">({num}번)</span></div>
 <div style="font-size:40px;margin-top:30px;color:#333;font-weight:700">{T['sub']}</div>
-<div style="position:absolute;right:80px;bottom:56px;font-size:30px;color:#777;font-weight:700">쌤의 이슈노트 · 유형별 모의고사</div>
+<div style="position:absolute;right:80px;bottom:56px;font-size:30px;color:#777;font-weight:700">{os.environ.get('BRAND','쌤의 이슈노트')} · 유형별 모의고사</div>
 </div></body></html>""")
             await pg.screenshot(path=f'{out}/thumb_{P}.png')
         await b.close()

@@ -1080,5 +1080,7 @@
    "done": false
   }
  ],
- "category_name": "유형별 모의고사 해설 (12/14 확인, 사용자가 이름 변경)"
+ "category_name": "유형별 모의고사 해설 (12/14 확인, 사용자가 이름 변경)",
+ "status": "paused 2026-12-26 — 쌤의 이슈노트(kkhland) 모의고사 해설 글을 고등영어 모의고사 해설(kkhlandbr.tistory.com)로 이전 중. 사용자 요청 시 남은 고1(23번~)을 kkhlandbr에 발행",
+ "target_blog_next": "https://kkhlandbr.tistory.com/"
 }

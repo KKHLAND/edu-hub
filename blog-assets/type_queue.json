@@ -859,7 +859,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d04 P1 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-title",
@@ -874,7 +875,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d04 P2 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-chart",
@@ -889,7 +891,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d04 P3 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-content",
@@ -904,7 +907,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d04 P4 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-notice",
@@ -920,7 +924,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d04 P5 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-grammar",
@@ -935,7 +940,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d04 P6 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-vocab",
@@ -950,7 +956,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d04 P7 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-blank1",
@@ -966,7 +973,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d04 P8 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-blank2",
@@ -982,7 +990,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d05 P1 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-irrelevant",
@@ -997,7 +1006,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d05 P2 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-order",
@@ -1013,7 +1023,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d05 P3 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-insert",
@@ -1029,7 +1040,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d05 P4 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-summary",
@@ -1044,7 +1056,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d05 P5 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-long1",
@@ -1060,7 +1073,8 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d05 P6 @f19230e (kkhlandbr용 썸네일)"
   },
   {
    "code": "g1-long2",
@@ -1077,10 +1091,12 @@
     "09g1",
     "10g1"
    ],
-   "done": false
+   "done": false,
+   "prepared": "type/g1_d05 P7 @f19230e (kkhlandbr용 썸네일)"
   }
  ],
  "category_name": "유형별 모의고사 해설 (12/14 확인, 사용자가 이름 변경)",
  "status": "paused 2026-12-26 — 쌤의 이슈노트(kkhland) 모의고사 해설 글을 고등영어 모의고사 해설(kkhlandbr.tistory.com)로 이전 중. 사용자 요청 시 남은 고1(23번~)을 kkhlandbr에 발행",
- "target_blog_next": "https://kkhlandbr.tistory.com/"
+ "target_blog_next": "https://kkhlandbr.tistory.com/",
+ "kkhlandbr_note": "2026-12-26 확인: kkhlandbr 임시저장 100개(최대)라 임시저장 불가 → 생성물만 준비. kkhlandbr 유형별 카테고리 이름은 '유형별'로 보임(이전 중인 22번 글 기준). 글 끝 회차별 해설 링크는 아직 kkhland 주소."
 }

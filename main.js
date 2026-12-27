@@ -146,6 +146,40 @@
     $("#resetBtn").hidden = !conditions.length;
   }
 
+  // ---------- 등장 효과: 화면에 들어올 때 한 번 떠오름 ----------
+  const watcher =
+    "IntersectionObserver" in window
+      ? new IntersectionObserver((entries) => {
+          entries.filter((e) => e.isIntersecting).forEach((e, i) => {
+            e.target.style.setProperty("--delay", `${Math.min(i, 8) * 0.05}s`);
+            e.target.classList.add("is-in");
+            watcher.unobserve(e.target);
+            if (e.target.matches(".stats")) countUp();
+          });
+        }, { rootMargin: "0px 0px -6% 0px" })
+      : null;
+  const reveal = (els) =>
+    els.forEach((el) => {
+      if (!watcher) return el.classList.add("is-in");
+      el.classList.add("reveal");
+      watcher.observe(el);
+    });
+
+  // 수록 현황 숫자
+  const STATS = { statAll: BASE_APPS.length, statFree: BASE_APPS.filter((a) => !a.needsKey).length };
+  const showStats = (rate) =>
+    Object.entries(STATS).forEach(([id, n]) => ($("#" + id).textContent = Math.round(n * rate)));
+  function countUp() {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min(Math.max((now - start) / 900, 0), 1);
+      showStats(1 - (1 - t) ** 3);
+      if (t < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
   function setPressed(el, on) {
     el.classList.toggle("is-active", on);
     el.setAttribute("aria-pressed", on);
@@ -156,12 +190,14 @@
     $$(".keyseg__btn").forEach((el) => setPressed(el, el.dataset.key === key));
     $("#keyNote").hidden = key !== "key";
     render();
+    reveal($$(".card"));
   }
 
   function setFilter(filter, scroll = false) {
     state.filter = filter;
     $$(".cat").forEach((el) => setPressed(el, el.dataset.filter === filter));
     render();
+    reveal($$(".card"));
     if (scroll) scrollToApps();
   }
 
@@ -216,6 +252,13 @@
   // 업무 분류 (목록을 내려 보던 중이면 목록 처음으로 올려 줌)
   $$(".cat").forEach((el) =>
     el.addEventListener("click", () => setFilter(el.dataset.filter, $("#apps").getBoundingClientRect().top < 0))
+  );
+  $$(".stat").forEach((el) =>
+    el.addEventListener("click", () => {
+      setQuery("");
+      setKey(el.dataset.stat);
+      setFilter("all", true);
+    })
   );
   $("#resetBtn").addEventListener("click", resetAll);
   $("#homeLink").addEventListener("click", (e) => {
@@ -430,5 +473,7 @@
   });
 
   $("#heroCount").textContent = `${BASE_APPS.length}개의 앱을 `;
+  showStats(1);
   setFilter("all");
+  reveal($$(".reveal:not(.card)"));
 })();

@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>eduhub · 선생님을 위한 앱 저장소</title>
-  <meta name="theme-color" content="#2b6bf3" />
+  <meta name="theme-color" content="#00866a" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icons/icon-192.png" type="image/png" />
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" />
   <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <!-- 상단 내비게이션 -->
@@ -25,7 +26,7 @@
       </a>
       <nav class="nav__menu" aria-label="주요 메뉴">
         <a href="#apps">앱 찾기</a>
-        <a href="#submit">내 앱 추가</a>
+        <a href="#submit" class="nav__cta">내 앱 추가</a>
       </nav>
       <button class="nav__install" id="installBtn" hidden>앱 설치</button>
       <button class="nav__search" id="navSearchBtn" aria-label="검색">
@@ -39,8 +40,10 @@
   <section class="hero">
     <img class="hero__photo" src="images/hero-classroom.webp" alt="" width="1920" height="897" fetchpriority="high" />
     <div class="hero__inner">
-      <h1 class="hero__title">선생님 업무에 필요한 앱,<br />여기서 바로 찾으세요</h1>
-      <p class="hero__desc">문항 출제부터 채점, 생기부, 성적 분석까지 <span id="heroCount"></span>한곳에 모았습니다.</p>
+      <h1 class="hero__title"><span>필요한 업무 앱,</span> <span>여기서 바로</span> <span>찾으세요</span></h1>
+      <div class="hero__card">
+      <h2>어떤 앱을 찾으세요?</h2>
+      <p>문항 출제부터 채점, 생기부, 성적 분석까지 <span id="heroCount"></span>한곳에 모았습니다.</p>
       <div class="search" id="search">
         <label class="search__field">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
@@ -57,13 +60,17 @@
         <button data-query="손글씨">손글씨</button>
         <button data-query="hwpx">한글 문서</button>
       </div>
+      </div>
     </div>
   </section>
 
   <!-- 앱 찾기: 업무 분류 → 앱 목록 -->
   <section class="apps" id="apps">
-    <div class="apps__head">
-      <h2>어떤 업무를 하시나요?</h2>
+    <div class="apps__head reveal">
+      <div>
+        <p class="label">앱 찾기</p>
+        <h2>어떤 업무를 하시나요?</h2>
+      </div>
       <!-- Gemini API 키 필요 여부 -->
       <div class="keyseg" id="keySeg" role="group" aria-label="API 키 필요 여부">
         <button class="keyseg__btn is-active" data-key="all" aria-pressed="true">전체</button>
@@ -90,19 +97,25 @@
     </div>
   </section>
 
-  <!-- 앱 등록 안내 -->
+  <!-- 앱 등록 안내 + 수록 현황 -->
   <section class="submit" id="submit">
     <div class="submit__inner">
-      <div>
-        <h2>직접 만든 앱도 함께 두세요</h2>
-        <p>추가한 앱은 <b>이 브라우저에만 저장</b>되어 선생님 화면에서만 보입니다.<br />
+      <div class="reveal">
+        <p class="label">내 앱 추가</p>
+        <h2>직접 만든 앱도<br />함께 두세요</h2>
+        <p>추가한 앱은 <b>이 브라우저에만 저장</b>되어 선생님 화면에서만 보입니다.
           <code>http://localhost:3000</code>처럼 내 컴퓨터에서 돌리는 앱 주소도 넣을 수 있어요.</p>
+        <div class="submit__acts">
+          <button class="btn" id="addMyAppBtn">내 앱 추가하기</button>
+          <button class="btn btn--ghost" id="exportMineBtn" hidden>내 앱 백업</button>
+          <label class="btn btn--ghost" for="importMine">불러오기</label>
+          <input type="file" id="importMine" accept=".json,.js" hidden />
+        </div>
       </div>
-      <div class="submit__acts">
-        <button class="btn" id="addMyAppBtn">내 앱 추가하기</button>
-        <button class="btn btn--ghost" id="exportMineBtn" hidden>내 앱 백업</button>
-        <label class="btn btn--ghost" for="importMine">불러오기</label>
-        <input type="file" id="importMine" accept=".json,.js" hidden />
+      <!-- 숫자는 main.js가 apps.js를 세어 채움. 누르면 해당 앱 목록으로 이동 -->
+      <div class="stats reveal">
+        <button class="stat" data-stat="all"><span>모아 둔 앱</span><strong><b id="statAll">0</b>개</strong></button>
+        <button class="stat" data-stat="free"><span>키 없이 바로 쓰는 앱</span><strong><b id="statFree">0</b>개</strong></button>
       </div>
     </div>
   </section>
@@ -110,8 +123,11 @@
   </main>
 
   <footer class="footer">
-    <p><b>eduhub</b> · 고등학교 선생님을 위한 앱 저장소</p>
-    <p class="muted">© 2026 eduhub. 수록된 앱은 각 제작자에게 저작권이 있습니다. · <a href="admin.html">앱 관리</a></p>
+    <div class="footer__inner">
+      <p><b>eduhub</b> · 고등학교 선생님을 위한 앱 저장소</p>
+      <p>© 2026 eduhub. 수록된 앱은 각 제작자에게 저작권이 있습니다. · <a href="admin.html">앱 관리</a></p>
+      <p class="footer__word reveal" aria-hidden="true">Start eduhub</p>
+    </div>
   </footer>
 
   <!-- 앱 상세 모달 -->

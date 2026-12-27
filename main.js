@@ -96,16 +96,16 @@
     const cat = catOf(app);
     return `
         <article class="card" data-id="${escape(app.id)}">
-          <span class="card__emoji c-${cat.color}" aria-hidden="true">${escape(app.emoji)}</span>
-          <div>
-            <span class="card__cat t-${cat.color}">${escape(cat.label)}</span>
-            <h3><button class="card__name" title="자세히 보기">${escape(app.name)}</button></h3>
+          <div class="card__top c-${cat.color}">
+            <span class="card__emoji" aria-hidden="true">${escape(app.emoji)}</span>
+            <span class="card__cat">${escape(cat.label)}</span>
+            ${app.mine ? '<span class="badge badge--mine">내 앱</span>' : ""}
+            ${app.isNew ? '<span class="badge">NEW</span>' : ""}
           </div>
+          <h3><button class="card__name" title="자세히 보기">${escape(app.name)}</button></h3>
           <p class="card__desc">${escape(app.desc)}</p>
           <div class="card__foot">
             ${keyTag(app)}
-            ${app.mine ? '<span class="badge badge--mine">내 앱</span>' : ""}
-            ${app.isNew ? '<span class="badge">NEW</span>' : ""}
             ${
               hasUrl(app)
                 ? `<a class="card__open" href="${escape(app.url)}" target="_blank" rel="noopener" aria-label="${escape(app.name)} 열기 (새 창)">열기</a>`

@@ -61,10 +61,10 @@
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--nav-h); }
 body {
   margin: 0;
-  font-family: "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, -apple-system, sans-serif;
   color: var(--text);
   background: var(--bg);
   line-height: 1.6;
@@ -77,32 +77,33 @@ svg { display: block; }
 /* ---------- 내비게이션 ---------- */
 .nav {
   position: sticky; top: 0; z-index: 50;
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: blur(10px);
+  background: var(--bg);
   transition: box-shadow .2s;
 }
 .nav.is-scrolled { box-shadow: 0 1px 0 var(--line), 0 4px 16px rgba(0,0,0,.05); }
 .nav__inner {
-  max-width: var(--maxw); margin: 0 auto; padding: 14px 16px;
+  position: relative; max-width: 1440px; margin: 0 auto; padding: 14px 40px; min-height: var(--nav-h);
   display: flex; align-items: center; gap: 20px;
 }
 .brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; }
 .brand__name b { color: var(--primary); }
 .brand__logo { color: var(--primary); width: 30px; height: 30px; }
-.nav__menu { margin-left: auto; display: flex; align-items: center; gap: 8px; }
-.nav__menu a { padding: 8px 14px; border-radius: 10px; font-size: 15px; font-weight: 500; }
-.nav__menu a:not(.nav__cta):hover { text-decoration: underline; text-decoration-color: var(--primary); text-decoration-thickness: 2px; text-underline-offset: 8px; }
-.nav__menu .nav__cta { padding: 8px 18px; border-radius: 999px; background: var(--primary); color: var(--primary-ink); font-weight: 700; }
-.nav__cta:hover { filter: brightness(1.08); }
-.nav__search { background: none; border: 0; padding: 10px; border-radius: 10px; }
-.nav__search svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
-.nav__search:hover { background: var(--bg-soft); }
-.nav__install {
-  padding: 8px 14px; border: 0; border-radius: 10px; white-space: nowrap;
-  background: var(--primary); color: var(--primary-ink); font-size: 14px; font-weight: 700;
+.nav__menu { position: absolute; left: 50%; translate: -50% 0; display: flex; gap: 32px; }
+.nav__menu a { position: relative; padding: 8px 2px; font-size: 16px; }
+.nav__menu a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 2px; background: var(--primary);
+  scale: 0 1; transition: scale .25s;
 }
-.nav__install:hover { filter: brightness(1.05); }
-.nav__install[hidden] { display: none; }
+.nav__menu a:hover::after, .nav__menu a.is-current::after { scale: 1 1; }
+.nav__menu a.is-current { font-weight: 700; }
+.nav__acts { margin-left: auto; display: flex; gap: 8px; }
+.nav__cta, .nav__install {
+  display: flex; align-items: center; gap: 6px; padding: 9px 20px; border: 0; border-radius: 999px; white-space: nowrap;
+  background: var(--primary); color: var(--primary-ink); font-size: 15px; font-weight: 700;
+}
+.nav__install { background: var(--primary-bg); color: var(--primary); }
+.nav__cta:hover, .nav__install:hover { filter: brightness(1.08); }
+.nav__cta svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
 
 /* ---------- 히어로 ---------- */
 .hero { position: relative; background: #1b211f; }
@@ -136,18 +137,19 @@ svg { display: block; }
 .label { margin: 0 0 4px; color: var(--primary); font-size: 14px; font-weight: 700; }
 
 /* ---------- 등장 효과 (움직임 줄이기 설정이면 끔) ---------- */
-@keyframes rise { from { opacity: 0; transform: translateY(var(--rise, 24px)); } }
+@keyframes rise { from { opacity: 0; transform: translateY(var(--rise, 60%)); } }
 @keyframes settle { from { transform: scale(1.06); } }
 @media (prefers-reduced-motion: no-preference) {
   .hero { overflow-x: clip; }
   .hero__photo { animation: settle 1.6s cubic-bezier(.2, .7, .2, 1); clip-path: inset(0); }
-  .hero__title span { animation: rise .7s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .hero__title span { animation: rise .9s ease backwards; }
   .hero__title span:nth-child(2) { animation-delay: .1s; }
-  .hero__card { animation: rise .7s .3s cubic-bezier(.2, .7, .2, 1) backwards; }
+  .hero__card { animation: rise .9s .2s ease backwards; }
   /* .is-in은 화면에 들어올 때 main.js가 붙임 */
   .js .reveal:not(.is-in) { opacity: 0; }
-  .reveal { --rise: 64px; }
-  .js .reveal.is-in { animation: rise .8s var(--delay, 0s) cubic-bezier(.2, .7, .2, 1) backwards; }
+  .js .reveal.is-in { animation: rise .9s var(--delay, 0s) ease backwards; }
+  /* 분류를 바꿀 때는 기다리지 않게 짧고 작게 */
+  .js .is-quick .reveal.is-in { --rise: 20px; animation-duration: .35s; }
 }
 
 /* ---------- 검색 ---------- *//* ---------- 검색 ---------- */
@@ -185,12 +187,12 @@ svg { display: block; }
 
 /* ---------- 앱 찾기: 분류 ---------- */
 /* 배경은 화면 끝까지, 내용은 가운데 폭에 맞춤 */
-.apps { --gutter: max(16px, calc((100% - var(--maxw)) / 2 + 16px)); padding-top: 40px; }
+.apps { --gutter: max(16px, calc((100% - var(--maxw)) / 2 + 16px)); padding-top: 72px; }
 .apps__head, .cats, .shelf { padding-inline: var(--gutter); }
 .apps .keynote { margin: 14px var(--gutter); }
 .shelf { padding-block: 12px 88px; background: var(--shelf); }
 .apps__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
-.apps__head h2 { margin: 0; font-size: 28px; letter-spacing: -.01em; }
+.apps__head h2 { margin: 0; font-size: 36px; letter-spacing: -.01em; }
 .keyseg { display: flex; padding: 4px; background: var(--bg-soft); border-radius: 12px; }
 .keyseg__btn { white-space: nowrap; padding: 7px 14px; border: 0; border-radius: 9px; background: none; color: var(--muted); font-size: 14px; font-weight: 500; }
 .keyseg__btn:hover { color: var(--text); }
@@ -282,13 +284,13 @@ span.card__open { background: var(--bg-soft); color: var(--muted); font-weight: 
 .btn:has(+ input[type="file"]:focus-visible) { outline: 3px solid var(--primary); outline-offset: 2px; }
 
 /* ---------- 등록 안내 ---------- */
-.submit { background: var(--band); color: #fff; }
+.submit { background: var(--band); color: #fff; overflow: clip; }
 .submit__inner {
-  max-width: var(--maxw); margin: 0 auto; padding: 72px 16px;
+  max-width: var(--maxw); margin: 0 auto; padding: 110px 16px;
   display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 40px;
 }
 .submit .label { color: #fff; }
-.submit h2 { margin: 0 0 12px; font-size: 32px; line-height: 1.35; letter-spacing: -.02em; }
+.submit h2 { margin: 0 0 16px; font-size: 36px; line-height: 1.3; letter-spacing: -.02em; }
 .submit p:not(.label) { margin: 0; max-width: 32em; }
 .submit .btn { background: #fff; color: #00604c; }
 .submit .btn.btn--ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, .7); }
@@ -345,7 +347,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
 }
 .draft-bar a { color: var(--primary); font-weight: 700; }
 
-.footer { background: #101211; color: #b4bbb8; font-size: 14px; }
+.footer { overflow: clip; background: #101211; color: #b4bbb8; font-size: 14px; }
 .footer__inner { max-width: var(--maxw); margin: 0 auto; padding: 40px 16px 28px; }
 .footer p { margin: 4px 0; }
 .footer b { color: #fff; }
@@ -374,6 +376,9 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
 .totop.is-visible { opacity: 1; pointer-events: auto; }
 
 /* ---------- 반응형 ---------- */
+@media (min-width: 1200px) {
+  .hero__title { font-size: 58px; }
+}
 @media (max-width: 860px) {
   /* 좁은 화면에서는 분류를 3칸씩 모두 펼쳐 숨은 항목이 없게 */
   .cats { position: static; grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); }
@@ -389,12 +394,15 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
   .submit h2 { font-size: 27px; }
   .search__field { height: 54px; }
   .search__field input:not([type="checkbox"]) { font-size: 16px; }
-  .nav__inner { gap: 6px; padding: 10px 16px; }
-  .nav__menu { gap: 2px; }
-  .nav__menu a { padding: 8px 10px; font-size: 14px; }
-  .nav__menu .nav__cta { padding: 7px 14px; }
-  .nav__install:not([hidden]) ~ .nav__search { display: none; }
-  .apps { padding-top: 28px; }
+  .nav__inner { gap: 6px; padding: 8px 16px; }
+  .nav__menu { position: static; translate: none; margin-left: auto; gap: 16px; }
+  .nav__menu a { font-size: 15px; }
+  .nav__menu [data-spy="top"], .nav__cta span { display: none; }
+  .nav__acts { margin-left: 12px; }
+  .nav__cta { padding: 11px; }
+  .nav__install { padding: 9px 14px; }
+  .nav__install:not([hidden]) ~ .nav__cta { display: none; }
+  .apps { padding-top: 40px; }
   .shelf { padding-bottom: 56px; }
   .apps__head h2 { font-size: 24px; }
   .keyseg { width: 100%; }

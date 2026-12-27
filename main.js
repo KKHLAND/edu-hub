@@ -151,7 +151,7 @@
     "IntersectionObserver" in window
       ? new IntersectionObserver((entries) => {
           entries.filter((e) => e.isIntersecting).forEach((e, i) => {
-            e.target.style.setProperty("--delay", `${Math.min(i, 8) * 0.05}s`);
+            e.target.style.setProperty("--delay", `${Math.min(i, 5) * 0.1}s`);
             e.target.classList.add("is-in");
             watcher.unobserve(e.target);
             if (e.target.matches(".stats")) countUp();
@@ -347,11 +347,26 @@
     if (e.target === modal) modal.close();
   });
 
+  // 상단 메뉴: 지금 화면에 보이는 구역에 밑줄
+  const spies = [...$$("#navMenu a")];
+  function markSection() {
+    const line = window.innerHeight * 0.5;
+    const passed = spies.filter((a) => $("#" + a.dataset.spy).getBoundingClientRect().top <= line);
+    const now = passed[passed.length - 1] || spies[0];
+    spies.forEach((a) => {
+      a.classList.toggle("is-current", a === now);
+      if (a === now) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    });
+  }
+  markSection();
+
   // 스크롤 시 헤더 그림자 / 맨 위로 버튼
   const toTop = $("#toTop");
   window.addEventListener("scroll", () => {
     const y = window.scrollY;
     $("#nav").classList.toggle("is-scrolled", y > 10);
+    markSection();
     toTop.classList.toggle("is-visible", y > 400);
   });
   toTop.addEventListener("click", () => window.scrollTo({ top: 0 }));
@@ -476,4 +491,8 @@
   showStats(1);
   setFilter("all");
   reveal($$(".reveal:not(.card)"));
+  // 처음에만 크게 떠오르고, 분류·검색으로 목록을 바꾼 뒤에는 빠르게
+  $$(".cat, .keyseg__btn, .stat, .quick button, .search").forEach((el) =>
+    el.addEventListener("pointerdown", () => grid.classList.add("is-quick"))
+  );
 })();

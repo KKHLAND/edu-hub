@@ -1,6 +1,6 @@
 // 앱 설치(PWA)용 서비스 워커
 // 항상 네트워크에서 최신 파일을 먼저 받고, 오프라인일 때만 저장해 둔 사본을 보여줌
-const CACHE = "eduhub-v2";
+const CACHE = "eduhub-v3";
 const SHELL = [
   "./",
   "index.html",
@@ -13,6 +13,7 @@ const SHELL = [
   "admin.js",
   "pwa.js",
   "manifest.webmanifest",
+  "images/hero-classroom.webp",
   "icons/icon-192.png",
   "icons/icon-512.png",
 ];

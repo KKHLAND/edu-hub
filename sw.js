@@ -13,7 +13,7 @@ const SHELL = [
   "admin.js",
   "pwa.js",
   "manifest.webmanifest",
-  "images/hero-classroom.webp",
+  "images/hero-teachers.webp",
   "icons/icon-192.png",
   "icons/icon-512.png",
 ];

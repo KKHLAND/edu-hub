@@ -377,14 +377,9 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
 }
 .totop.is-visible { opacity: 1; pointer-events: auto; }
 
-/* 링크 복사 안내 */
-.toast {
-  position: fixed; z-index: 60; left: 50%; bottom: 32px; translate: -50% 12px; width: max-content; max-width: calc(100% - 32px);
-  margin: 0; padding: 12px 20px; border-radius: 12px; background: #101211; color: #fff; font-size: 15px;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, .16), var(--shadow-lg);
-  opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, translate .2s, visibility .2s;
-}
-.toast.is-visible { opacity: 1; visibility: visible; translate: -50% 0; }
+/* 공유 창 */
+.modal--share input { width: 100%; font-size: 15px; background: var(--bg-soft); }
+#shareStatus { min-height: 1.6em; font-size: 15px; font-weight: 700; color: var(--primary); }
 
 /* ---------- 반응형 ---------- */
 @media (min-width: 1200px) {

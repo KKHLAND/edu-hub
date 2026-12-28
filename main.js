@@ -35,6 +35,9 @@
     String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   const hasUrl = (app) => /^https?:\/\//i.test(app.url || "");
+  // 내 컴퓨터에서만 열리는 주소는 받는 사람이 열 수 없으므로 공유 버튼을 숨김
+  const canShare = (app) =>
+    hasUrl(app) && !/^https?:\/\/(localhost|127\.|0\.0\.0\.0|\[::1\])/i.test(app.url);
 
   // 분류 버튼 아이콘 (48×48 선 그림)
   const ICONS = {
@@ -234,6 +237,11 @@
         hasUrl(app)
           ? `<a class="btn" href="${escape(app.url)}" target="_blank" rel="noopener">앱 열기 ↗</a>`
           : `<span class="btn is-disabled">링크 준비 중</span>`
+      }
+      ${
+        canShare(app)
+          ? `<button class="btn btn--ghost" data-share data-share-url="${escape(app.url)}" data-share-title="${escape(app.name)}">이 앱 공유하기</button>`
+          : ""
       }
       ${
         app.mine

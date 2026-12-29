@@ -176,6 +176,11 @@
     persist("기본 제작자 이름 변경");
   });
 
-  if (Store.load()) status.textContent = "✎ 이 브라우저에 저장된 수정본을 불러왔어요.";
+  const draft = Store.load();
+  if (draft) {
+    const added = apps.length - draft.apps.length;
+    status.textContent =
+      "✎ 이 브라우저에 저장된 수정본을 불러왔어요." + (added ? ` 그 뒤 새로 추가된 앱 ${added}개도 함께 넣었어요.` : "");
+  }
   render();
 })();

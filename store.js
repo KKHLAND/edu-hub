@@ -13,9 +13,11 @@ const Store = (() => {
     }
   }
 
+  // base: 저장할 때 apps.js에 있던 앱 id. 나중에 "그 뒤 새로 추가된 앱"과 "일부러 삭제한 앱"을 구분하는 기준
   function save(apps, owner) {
     try {
-      localStorage.setItem(KEY, JSON.stringify({ apps, owner, savedAt: Date.now() }));
+      const base = APPS.map((a) => a.id);
+      localStorage.setItem(KEY, JSON.stringify({ apps, owner, base, savedAt: Date.now() }));
       return true;
     } catch {
       return false;
@@ -28,11 +30,58 @@ const Store = (() => {
     } catch {}
   }
 
-  // 사이트가 실제로 보여줄 목록: 임시 저장본이 있으면 그것, 없으면 apps.js
+  // base가 없는 옛 저장본용: base를 저장하기 전까지 apps.js에 추가된 앱을 추가된 순서대로 묶은 것.
+  // 지난 기록이므로 앞으로 앱을 추가해도 고치지 않아도 됨
+  const HISTORY = [
+    [
+      "teaching-plan", "cross-subject-quiz", "item-check", "cutoff-simulator", "essay-grader", "record-500",
+      "record-250", "record-mate", "worksheet-typer", "interview-questions", "material-converter", "slide-script",
+      "ocr-it", "examform-gen", "grade5", "report-gen", "textbook-selection", "textbook-certificate",
+      "school-calendar", "smart-planner", "voca1800", "voca2500", "markitdown-studio", "slide-cleaner",
+    ],
+    ["style-polishing"],
+    ["handwriting-ocr"],
+    ["interview-lab"],
+    ["form-revival"],
+    ["handwriting-summarizer"],
+    ["data-transition"],
+    ["multi-inspection"],
+    ["twin-item"],
+  ];
+
+  // 옛 저장본에 남아 있는 가장 최근 앱까지는 본 적이 있다고 봄 (그중 없는 앱은 삭제한 것).
+  // 그보다 뒤에 추가된 앱은 삭제한 것인지 알 수 없으므로, 놓치지 않도록 새 앱으로 봄
+  function guessBase(apps) {
+    const ids = new Set(apps.map((a) => a.id));
+    let newest = 0;
+    HISTORY.forEach((group, i) => {
+      if (group.some((id) => ids.has(id))) newest = i;
+    });
+    return HISTORY.slice(0, newest + 1).flat();
+  }
+
+  const urlKey = (app) => (/^https?:/i.test(app.url || "") ? app.url.trim().replace(/\/+$/, "").toLowerCase() : "");
+
+  // 저장본의 수정·삭제·순서는 그대로 두고, 저장한 뒤 apps.js에 새로 추가된 앱만 끼워 넣음
+  function mergeNew(draft) {
+    const seen = new Set([...(Array.isArray(draft.base) ? draft.base : guessBase(draft.apps)), ...draft.apps.map((a) => a.id)]);
+    const urls = new Set(draft.apps.map(urlKey).filter(Boolean)); // 관리 페이지에서 직접 추가해 둔 같은 앱
+    const apps = [...draft.apps];
+    APPS.forEach((app, i) => {
+      if (seen.has(app.id) || urls.has(urlKey(app))) return;
+      // apps.js에서 바로 앞에 있던 앱 뒤에 넣음
+      let at = -1;
+      for (let j = i - 1; j >= 0 && at < 0; j--) at = apps.findIndex((a) => a.id === APPS[j].id);
+      apps.splice(at + 1, 0, app);
+    });
+    return apps;
+  }
+
+  // 사이트가 실제로 보여줄 목록: 임시 저장본이 있으면 그것(+ 그 뒤 추가된 앱), 없으면 apps.js
   function current() {
     const draft = load();
     return {
-      apps: draft ? draft.apps : APPS,
+      apps: draft ? mergeNew(draft) : APPS,
       owner: draft && draft.owner ? draft.owner : MY_NAME,
       isDraft: !!draft,
     };

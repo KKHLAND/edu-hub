@@ -5,7 +5,7 @@ PT3 = [6, 13, 14, 21, 30, 32, 33, 34, 36, 42]
 
 L = {
 1: ("starting next month, we’ll introduce an AI-detection system to limit the overuse of AI → AI 탐지 시스템 도입 공지(③)", "AI를 책임감 있게 쓰라는 말 때문에 ⑤(AI 활용 학습의 장점)를 고르기 쉽습니다. 담화의 목적은 '다음 달부터 도입'하는 시스템 안내입니다."),
-2: ("When you apologize, you shouldn’t make excuses … Sincerely say you’re sorry, without any excuses. → 핑계 없이 진심을 담아 사과해야 한다(②)", "'말보다 행동'(③)은 대화에 나오지 않습니다. 엄마가 두 번 반복한 without excuses가 핵심입니다."),
+2: ("When you apologize, you shouldn’t make excuses … Sincerely say you’re sorry, without any excuses. → 핑계 없이 진심을 담아 사과해야 한다(②)", "'말보다 행동'(③)은 대화에 나오지 않습니다. 엄마가 거듭 말한 excuses(핑계)가 핵심입니다."),
 3: ("use something familiar as an example … help students understand the idea more easily → 친숙한 예로 새 개념을 쉽게 가르칠 수 있다(④)", "햄버거 비유가 문단 구조(글쓰기)의 예라서 ③(따라 쓰기)·⑤(아이디어 떠올리기)처럼 글쓰기 선택지가 함정입니다."),
 4: ("줄무늬 요가 매트, 창문 아래 피아노, 안락의자 옆 캔버스, 벽의 둥근 조명, 책장 위 스피커 두 개를 확인하세요. 그림에는 스피커가 하나뿐이라 ⑤가 일치하지 않습니다.", "The two speakers처럼 '개수'가 단골 함정입니다. 물건의 위치뿐 아니라 숫자도 메모하세요."),
 5: ("비가 오면 미니 올림픽을 못 한다는 말에 I’ll prepare board games as a backup by tomorrow → 여자가 보드 게임 준비(②)", "간식 구매·자원봉사자 모집은 여자가 이미 끝냈고, 포스터 게시·의자와 책 배치는 남자가 한 일입니다."),
@@ -25,7 +25,7 @@ L = {
 R = {
 18: "야외 놀이공원 현장체험학습이 한파 예보로 안전하지 않을 수 있어 <b>장소를 시립 과학 박물관으로 변경</b>한다는 안내문입니다(④). 박물관 관람 유의사항(③)은 나오지 않습니다.",
 19: "혼자 노래를 시작하며 목소리가 떨리고 심장이 빨리 뛰다가(nervous) → Durwood가 함께 노래하자 <b>참았던 숨을 내쉬고 긴장이 풀렸다</b>(relieved). nervous → relieved(①)",
-20: "<b>Focus on engagement, not entertainment.</b> 학습 게임은 재미가 아니라 참여와 상호작용을 통한 학습에 초점을 두어야 한다(②). 규칙·보상을 늘리라는 ③은 정반대입니다.",
+20: "<b>Focus on engagement rather than entertainment.</b> 학습 게임은 재미가 아니라 참여와 상호작용을 통한 학습에 초점을 두어야 한다(②). 규칙·보상을 늘리라는 ③은 정반대입니다.",
 21: "우리는 움직이도록 만들어졌는데 하루 종일 의자에 앉아 기기에 사로잡혀 있다 → '우리의 설계에서 점점 멀어진다' = <b>생물학적으로 타고난 신체 활동적인 삶을 살지 못하는 것</b>(①). ②는 smart devices라는 단어만 빌린 함정입니다.",
 22: "끌어당김의 법칙에서 가장 강력한 끌어당기는 힘은 <b>신념 체계</b>다. 원하는 것과 모순되는 제한적인 신념을 바꿔라 → 원하는 바를 이루려면 그에 맞는 신념 체계를 가져야 한다(③). 시각화(④)만으로는 부족하다는 글입니다.",
 23: "Darwin의 통찰처럼 변이가 종의 생존에 결정적이며, 인간도 <b>다양한 유형의 마음</b> 덕분에 재난에도 사라질 가능성이 낮다 → 생존에서 인간 마음의 다양성이 갖는 중요성(②).",

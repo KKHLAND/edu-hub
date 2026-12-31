@@ -18,7 +18,7 @@ L = {
 12: ("고글을 못 찾는 아내에게 베란다 건조대를 확인해 보라는 말 → '알겠어요. 지금 바로 찾아볼게요'(①)", "④(집에 가면 건조대를 설치할게요)는 drying stand를 빌린 함정입니다. 건조대는 이미 있고, 거기서 고글을 찾으면 됩니다."),
 13: ("일요일에 문을 닫으니 토요일에 가는 게 낫다는 말에 '좋은 정보네. 그럼 이번 토요일에 가야겠다'(③)", "②(간 지 1년쯤 됐다)는 남자가 아직 가 본 적 없다는 흐름과 맞지 않습니다. 마지막 말의 정보(Sunday 휴무)에 반응하는 답을 고르세요."),
 14: ("사건을 이야기로 연결하면 역사를 더 잘 이해할 수 있겠다는 학생에게 '맞아. 그렇게 하면 역사 공부가 훨씬 쉬워질 거야'(⑤)", "①(그 이야기에 감동했다)은 story라는 단어만 빌린 오답입니다. 학생의 깨달음을 확인해 주는 말이 자연스럽습니다."),
-15: ("Chloe wants to suggest that they remove a few spots to visit from their travel plan → '계획에서 몇 군데를 빼는 게 어때?'(⑤)", "③(여행을 다음 주로 바꾸자)은 일정 '변경'이라 상황과 다릅니다. remove a few spots = take out a few places로 바꿔 말한 것을 찾으세요."),
+15: ("Chloe wants to suggest to Daniel that they remove a few spots to visit from their travel plan → '계획에서 몇 군데를 빼는 게 어때?'(⑤)", "③(여행을 다음 주로 바꾸자)은 일정 '변경'이라 상황과 다릅니다. remove a few spots = take out a few places로 바꿔 말한 것을 찾으세요."),
 16: ("16번: we’ll learn about the laws concerning pets across the world → 여러 나라의 반려동물 관련 법(②)", "17번: 기니피그(스위스)·고양이(일본)·개(스페인)·앵무새(독일)가 나오고 햄스터(③)는 나오지 않습니다. First, Second, Next, Lastly 뒤의 나라와 동물을 짝지어 메모하세요."),
 }
 

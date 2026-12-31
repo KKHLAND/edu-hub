@@ -28,27 +28,27 @@ S['29'] = '<h2>29번 · 어법 [2점]</h2>\n' + img(29) + '''<h3>① 지문 구�
 <div class="key"><span class="en">This process explains why <b>the first few minutes</b> of an intense workout ④ <b>is</b> often so miserable.</span><br>why 절의 주어는 the first few minutes(복수)입니다. of an intense workout은 수식어이므로 동사는 <b>are</b>가 되어야 합니다.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
-<li>① which <span class="x">— 콤마 뒤 계속적 용법. 앞의 one without it(산소 없이 하는 것)을 받고 뒤가 불완전(주어 없음)하므로 맞습니다.</span></li>
+<li>① which <span class="x">— 콤마 뒤 계속적 용법. 앞의 without it(산소 없이 이루어지는 방식)을 받고 뒤가 불완전(주어 없음)하므로 맞습니다.</span></li>
 <li>② to access <span class="x">— 형용사(quicker and easier) + for 의미상 주어 + to부정사: '우리 몸이 이용하기에 더 빠르고 쉬운'. 맞습니다.</span></li>
 <li>③ creating <span class="x">— 앞 절 전체의 결과를 나타내는 분사구문(그래서 너무 많은 젖산을 만든다). 맞습니다.</span></li>
 <li class="ans">④ is <span class="o">— 정답(틀린 것).</span> 주어 minutes(복수) → are</li>
 <li>⑤ warmed <span class="x">— we’re warmed up: 몸이 '데워지는' 수동이므로 과거분사가 맞습니다.</span></li>
 </ul>
 <h3>④ 핵심 구문</h3>
-<div class="key"><span class="en">The sickness, muscle weakness, and sweating you experience after pushing yourself too hard at the gym <b>are</b> the feeling of anaerobic overload.</span><br>같은 글에서 주어가 길어도 동사는 맨 앞 명사들(복수)에 맞췄습니다. you experience …는 목적격 관계대명사가 생략된 수식어입니다.</div>
+<div class="key"><span class="en">The sickness, muscle weakness, and sweating you experience after you’ve pushed it too hard at the gym <b>is</b> the feeling of anaerobic overload.</span><br>나열된 세 증상을 하나의 느낌으로 묶어 단수 동사 is를 썼습니다. you experience …는 목적격 관계대명사가 생략된 수식어입니다.</div>
 <div class="tip"><b>어법 공략법</b> 동사 밑줄은 <b>진짜 주어</b>를 찾아 수를 맞추세요. 'A of B' 구조에서는 B(workout)가 아니라 A(minutes)가 주어입니다.</div>'''
 
 S['30'] = '<h2>30번 · 문맥상 낱말의 쓰임 [3점]</h2>\n' + img(30) + '''<h3>① 지문 구조</h3>
 <p><b>주장</b> 단락을 짧게 유지하라: 글은 눈을 먼저 사로잡는다 → 짧은 단락은 여백 덕분에 매력적, 긴 덩어리는 읽기를 꺼리게 한다 → <b>반론 처리</b> 잦은 단락 나누기가 요지 전개를 해칠까 걱정하지만 이점이 더 크다 → <b>단서</b> 하지만 지나치지 말라: 아주 짧은 단락의 연속도 짜증스럽다 → 그것들은 생각의 흐름을 끊어 독자의 일을 (⑤)하게 만든다.</p>
 <h3>② 정답: ⑤ easier → harder</h3>
-<div class="key"><span class="en">Actually they make the reader’s job ⑤ <b>easier</b> by cutting the natural thread of thought.</span><br>기자들은 기사를 쉽게 만들려고 아주 짧은 단락을 쓰지만, <b>Actually</b>(사실은) 생각의 흐름을 끊어 독자의 일을 <b>더 어렵게(harder)</b> 만든다는 반전입니다.</div>
+<div class="key"><span class="en">Actually they make the reader’s job ⑤ <b>easier</b> by chopping up a natural train of thought.</span><br>기자들은 기사를 쉽게 만들려고 아주 짧은 단락을 쓰지만, <b>Actually</b>(사실은) 생각의 흐름을 끊어 독자의 일을 <b>더 어렵게(harder)</b> 만든다는 반전입니다.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
 <li>① visual <span class="x">— 글은 뇌보다 '눈'을 먼저 사로잡으므로 '시각적'. 적절합니다.</span></li>
 <li>② inviting <span class="x">— 여백 덕분에 '매력적으로(읽고 싶게)' 보인다. 적절합니다.</span></li>
 <li>③ damage <span class="x">— 잦은 단락 나누기가 요지 전개를 '해칠' 것이라는 걱정. 적절합니다.</span></li>
 <li>④ annoying <span class="x">— 아주 짧은 단락의 연속은 너무 긴 단락만큼 '짜증스럽다'. 적절합니다.</span></li>
-<li class="ans">⑤ easier <span class="o">— 정답(부적절).</span> Actually + cutting the natural thread → harder</li>
+<li class="ans">⑤ easier <span class="o">— 정답(부적절).</span> Actually + chopping up a natural train of thought → harder</li>
 </ul>
 <h3>④ 핵심 구문</h3>
 <div class="key"><span class="en">A succession of tiny paragraphs is <b>as</b> annoying <b>as</b> a paragraph that’s too long.</span><br>as + 형용사 + as: '~만큼 …한'. 주어는 A succession(단수)이라 is가 쓰였습니다.</div>
@@ -68,23 +68,23 @@ S['42'] = '<h2>42번 · 장문 어휘 [3점] (41번 제목 포함)</h2>\n' + img
 </ul>
 <h3>④ 41번 제목도 함께</h3>
 <div class="key">인터넷·소셜 미디어라는 새 매체가 슬랭의 확산 방식을 바꾸었다 → <b>① When Slang Meets New Media</b>. ⑤(전통 매체에서 언어가 진화하는 방식)는 글의 대비 대상을 주제로 착각한 오답이고, ④는 Barrier·Social Networks 단어만 빌렸습니다.</div>
-<div class="tip"><b>장문 어휘 공략법</b> 마지막 문장의 밑줄은 <b>and 뒤 결과</b>(memes are transmitted at rapid pace)와 맞는지 확인하세요. 원인과 결과의 방향이 어긋나는 단어가 정답입니다.</div>'''
+<div class="tip"><b>장문 어휘 공략법</b> 마지막 문장의 밑줄은 <b>and 뒤 결과</b>(memes are now transmitted at rapid pace)와 맞는지 확인하세요. 원인과 결과의 방향이 어긋나는 단어가 정답입니다.</div>'''
 
 S['31'] = '<h2>31번 · 빈칸 추론(단어) [2점]</h2>\n' + img(31) + '''<h3>① 빈칸 문장의 역할</h3>
 <p><b>빈칸 문장(주제)</b> 우리의 입맛은 ______이다 → 처음 마신 우유 뒤에도 음식과의 관계를 형성한 '사람'이 있었다 → 가족·친구·학교·직장에서 먹는 법을 배운다 → 한 마을의 사과파이 레시피 → 입맛은 바이러스처럼 사람에서 사람으로 퍼진다 → 우리는 다른 사람들을 그들의 식생활로 관찰한다.</p>
 <h3>② 정답 근거</h3>
-<div class="key"><span class="en">We learn to eat <b>from family and friends</b>, at school and at work. … Tastes spread like this <b>from person to person</b>, like a virus</span><br>입맛은 사람들과의 관계 속에서 배우고 퍼진다 → <b>① social(사회적)</b>.</div>
+<div class="key"><span class="en">We learn to eat <b>from our families and friends</b>, at school and in work. … Tastes spread like this, <b>person to person</b>, like viruses</span><br>입맛은 사람들과의 관계 속에서 배우고 퍼진다 → <b>① social(사회적)</b>.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
-<li class="ans">① social <span class="o">— 정답.</span> family and friends, person to person, who we are</li>
+<li class="ans">① social <span class="o">— 정답.</span> families and friends, person to person, who we are</li>
 <li>② fixed <span class="x">— 입맛은 퍼지고 바뀌는 것으로 묘사됩니다.</span></li>
 <li>③ simple <span class="x">— 입맛의 단순함은 다루지 않습니다.</span></li>
-<li>④ objective <span class="x">— 음식의 특성과 거의 무관하다(have little to do with the qualities of the food)고 했으므로 반대입니다.</span></li>
+<li>④ objective <span class="x">— 음식의 특성과 거의 무관하다(almost irrespective of the qualities of the food involved)고 했으므로 반대입니다.</span></li>
 <li>⑤ biological <span class="x">— 우유(생물학적 첫 음식)를 이용한 함정. 글은 우유보다 그 뒤의 '사람'을 강조합니다.</span></li>
 </ul>
 <h3>④ 핵심 구문</h3>
-<div class="key"><span class="en">We want these things not just because of what they are, <b>but because of who we are</b>.</span><br>not just A but B: 'A 때문만이 아니라 B 때문에'. B(우리가 누구인지)가 사회적 정체성을 강조합니다.</div>
-<div class="tip"><b>빈칸 공략법</b> 첫 문장 빈칸은 예시들의 <b>공통 분모</b>입니다. 예시마다 반복되는 말(family, friends, village, person to person)을 한 단어로 묶으세요.</div>'''
+<div class="key"><span class="en">We want these things not just because of what they are, <b>but who we are</b>.</span><br>not just because of A, but B: 'A 때문만이 아니라 B 때문에'. but 뒤에 because of가 생략되었습니다. B(우리가 누구인지)가 사회적 정체성을 강조합니다.</div>
+<div class="tip"><b>빈칸 공략법</b> 첫 문장 빈칸은 예시들의 <b>공통 분모</b>입니다. 예시마다 반복되는 말(families, friends, village, person to person)을 한 단어로 묶으세요.</div>'''
 
 S['32'] = '<h2>32번 · 빈칸 추론(구) [3점]</h2>\n' + img(32) + '''<h3>① 빈칸 문장의 역할</h3>
 <p><b>빈칸 문장(주제)</b> 스토아 철학의 통찰: 감정은 무작위가 아니라 ______ → 감정은 자동 반응이 아니라 사건을 어떻게 해석하는지에 의해 형성된다 → 예: 비난을 받으면 말 자체가 아니라 그것을 불공정하다고 인식해서 화가 난다 → 판단을 바꾸면 감정이 바뀐다.</p>
@@ -103,54 +103,54 @@ S['32'] = '<h2>32번 · 빈칸 추론(구) [3점]</h2>\n' + img(32) + '''<h3>①
 <div class="tip"><b>빈칸 공략법</b> 원인·결과를 담은 빈칸은 <b>화살표 방향</b>을 확인하세요. 해석 → 감정 순서를 뒤집은 ⑤가 이 문항의 가장 강한 함정입니다.</div>'''
 
 S['33'] = '<h2>33번 · 빈칸 추론(구) [3점]</h2>\n' + img(33) + '''<h3>① 빈칸 문장의 역할</h3>
-<p>고대 그리스인은 예술의 목표가 시각적 경험의 모방이라고 생각했다(사실적인 조각·도자기) → 회화는 남아 있지 않아 짐작만 할 수 있다 → <b>However</b>, 현실 모방이라는 정의는 문제가 있다 → Pollock은 의도적으로 아무것도 모방하지 않았다 → <b>빈칸 문장</b>: 그래서 모방으로서의 고대 그리스 예술관은 ______임을 보여 주었다.</p>
+<p>고대 그리스인은 예술의 목표가 시각적 경험의 모방이라고 생각했다(사실적인 조각·도자기) → 회화는 남아 있지 않아 짐작만 할 수 있다 → <b>하지만(though)</b> 현실 모방이라는 정의는 문제가 있다 → Pollock은 의도적으로 아무것도 모방하지 않았다 → <b>빈칸 문장</b>: 그래서 모방으로서의 고대 그리스 예술관은 ______임을 보여 주었다.</p>
 <h3>② 정답 근거</h3>
-<div class="key"><span class="en">They succeeded in making artworks that <b>did not imitate anything</b></span><br>모방하지 않은 예술도 예술이라면, '예술 = 모방'이라는 정의는 예술을 다 담지 못합니다 → <b>① does not sufficiently define art</b>.</div>
+<div class="key"><span class="en">They succeeded at making artwork that <b>did not copy anything</b></span><br>모방하지 않은 예술도 예술이라면, '예술 = 모방'이라는 정의는 예술을 다 담지 못합니다 → <b>① does not sufficiently define art</b>.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
-<li class="ans">① 예술을 충분히 정의하지 못한다 <span class="o">— 정답.</span> this definition … is problematic</li>
+<li class="ans">① 예술을 충분히 정의하지 못한다 <span class="o">— 정답.</span> This definition … has a problem</li>
 <li>② 역사적으로 추상 미술보다 선호된다 <span class="x">— 선호의 문제는 다루지 않습니다.</span></li>
 <li>③ 현대 미술만큼 비판받을 수 없다 <span class="x">— 오히려 모방 예술관이 비판받는 글입니다.</span></li>
 <li>④ 시대와 상관없이 예술이 보편적임을 증명한다 <span class="x">— Pollock의 예는 모방 예술관의 '한계'를 보여 줍니다.</span></li>
 <li>⑤ 현대 예술가들이 그리스 양식을 되살리도록 영감을 준다 <span class="x">— Pollock은 그리스 양식과 반대로 작업했습니다.</span></li>
 </ul>
 <h3>④ 핵심 구문</h3>
-<div class="key"><span class="en">Pollock and his fellow artists <b>would</b> consciously <b>avoid</b> making marks or areas that resemble recognizable objects.</span><br>과거의 습관을 나타내는 would: '~하곤 했다'. resemble은 타동사라 전치사 없이 목적어를 받습니다.</div>
-<div class="tip"><b>빈칸 공략법</b> 글 중간의 <b>However</b>가 글의 방향을 정합니다. 앞(모방 예술관 소개)이 아니라 뒤(그 정의의 문제점)가 빈칸의 내용입니다.</div>'''
+<div class="key"><span class="en">Pollock and his fellow artists <b>would</b> consciously <b>avoid</b> making marks or passages that resembled recognizable objects.</span><br>과거의 습관을 나타내는 would: '~하곤 했다'. resemble은 타동사라 전치사 없이 목적어를 받습니다.</div>
+<div class="tip"><b>빈칸 공략법</b> 글 중간의 <b>has a problem, though</b>가 글의 방향을 정합니다. 앞(모방 예술관 소개)이 아니라 뒤(그 정의의 문제점)가 빈칸의 내용입니다.</div>'''
 
 S['34'] = '<h2>34번 · 빈칸 추론(절) [3점]</h2>\n' + img(34) + '''<h3>① 빈칸 문장의 역할</h3>
 <p><b>질문</b> 몸이 가장 잘 안다면 왜 달리기 같은 자연스러운 일에서 쉽게 다칠까? → <b>빈칸 문장</b>: 한편으로 달리기는 아주 쉬워 보이지만 그것은 오직 ______ 때문이다 → 가장 강력한 슈퍼컴퓨터도 두 다리로 달리는 데 필요한 계산을 처리하지 못한다 → 달리기 지식은 근섬유·세포·DNA 깊이 묻혀 있다.</p>
 <h3>② 정답 근거</h3>
-<div class="key"><span class="en">The most powerful supercomputer on earth could not administer the vast number of calculations required to run on two legs</span><br>컴퓨터도 못 하는 복잡한 일을 몸이 해내니 쉬워 보이는 것 → <b>② our bodies are so very good at it</b>.</div>
+<div class="key"><span class="en">The most powerful supercomputer on the planet cannot administer the enormous number of computations it takes to run, untethered, on two legs</span><br>컴퓨터도 못 하는 복잡한 일을 몸이 해내니 쉬워 보이는 것 → <b>② our bodies are so very good at it</b>.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
 <li>① 장비가 많이 필요하지 않기 때문 <span class="x">— 장비 이야기는 없습니다.</span></li>
-<li class="ans">② 우리 몸이 그것을 아주 잘하기 때문 <span class="o">— 정답.</span> supercomputer could not → 몸은 해낸다</li>
+<li class="ans">② 우리 몸이 그것을 아주 잘하기 때문 <span class="o">— 정답.</span> supercomputer cannot → 몸은 해낸다</li>
 <li>③ 상상보다 에너지가 덜 들기 때문 <span class="x">— 에너지 소비는 다루지 않습니다.</span></li>
 <li>④ 어릴 때부터 연습해 왔기 때문 <span class="x">— 그럴듯하지만, 글은 연습이 아니라 몸에 '내재된' 지식(DNA)을 말합니다.</span></li>
-<li>⑤ 단순한 동작이 의식적 사고를 요구하기 때문 <span class="x">— not fully conscious to us와 정반대입니다.</span></li>
+<li>⑤ 단순한 동작이 의식적 사고를 요구하기 때문 <span class="x">— not all conscious to us와 정반대입니다.</span></li>
 </ul>
 <h3>④ 핵심 구문</h3>
-<div class="key"><span class="en">Our running knowledge is buried <b>so</b> deep in muscle fibers, cells, and our DNA <b>that</b> we have to accept we cannot fully explain its complexity.</span><br>so ~ that …: '너무 ~해서 …하다'. 몸의 지식이 의식 밖에 있다는 핵심을 담은 문장입니다.</div>
+<div class="key"><span class="en"><b>Because</b> our running knowledge is buried so deeply within muscle fibres, cells and our DNA, we have to accept <b>that</b> we cannot fully explain its complexities.</span><br>Because가 이끄는 이유의 부사절 + 주절: '아주 깊이 묻혀 있기 때문에 …을 받아들여야 한다'. that 이하는 accept의 목적어입니다. 몸의 지식이 의식 밖에 있다는 핵심을 담은 문장입니다.</div>
 <div class="tip"><b>빈칸 공략법</b> 'A처럼 보이지만 그것은 오직 B 때문이다' 구조에서 B는 <b>바로 뒤 예시</b>(슈퍼컴퓨터 비교)가 증명합니다. 예시가 무엇을 보여 주는지 한 줄로 요약하세요.</div>'''
 
 S['36'] = '<h2>36번 · 글의 순서 [3점]</h2>\n' + img(36) + '''<h3>① 단서 정리</h3>
 <table>
 <tr><th>단락</th><th>첫머리 단서</th><th>무엇을 받나</th></tr>
 <tr><td>주어진 글</td><td class="l">수학의 주된 관심사는 숫자가 아니라 <b>패턴·구조·대칭·연결</b></td><td class="l">→ 구체적인 예가 이어질 차례</td></tr>
-<tr><td>(B)</td><td class="l"><b>Take</b> the daily Sudoku puzzle, for example. 1~9를 한 번씩 채우는 규칙</td><td class="l">주어진 글의 예시 → 바로 뒤</td></tr>
-<tr><td>(A)</td><td class="l"><b>However</b>, the numerical values of the digits are irrelevant … 중요한 건 패턴</td><td class="l">(B)의 1~9 숫자를 받아 반전 → (B) 뒤</td></tr>
-<tr><td>(C)</td><td class="l">The mere <b>thought</b> of being contaminated by mathematics … 겁을 준다</td><td class="l">(A) 끝 '수학과 관련 없음' 홍보 문구를 받음 → 맨 끝</td></tr>
+<tr><td>(B)</td><td class="l"><b>Take, for example,</b> the Sudoku puzzles … 1~9를 한 번씩 채우는 규칙</td><td class="l">주어진 글의 예시 → 바로 뒤</td></tr>
+<tr><td>(A)</td><td class="l"><b>But</b> the numerical values of the digits are irrelevant … 중요한 건 패턴</td><td class="l">(B)의 1~9 숫자를 받아 반전 → (B) 뒤</td></tr>
+<tr><td>(C)</td><td class="l">even the <b>idea</b> that something might be spoiled by mathematics … 겁을 준다</td><td class="l">(A) 끝 '수학과 관련 없음' 홍보 문구를 받음 → 맨 끝</td></tr>
 </table>
 <h3>② 정답: ② (B)-(A)-(C)</h3>
 <div class="key">수학은 패턴의 학문 → (B) 스도쿠를 예로 들면 1~9를 한 번씩 → (A) 그러나 숫자의 값은 상관없고 패턴이 중요, 한 신문은 '수학과 관련 없습니다'라고 홍보 → (C) 수학이라는 생각만으로도 풀이자를 겁준다, 스도쿠를 할 수 있으면 수학도 할 수 있다.</div>
 <h3>③ 오답 순서가 안 되는 이유</h3>
 <ul class="ch">
-<li>(A)로 시작(①) <span class="x">— However와 the digits가 가리킬 숫자 퍼즐이 아직 나오지 않았습니다.</span></li>
+<li>(A)로 시작(①) <span class="x">— But과 the digits가 가리킬 숫자 퍼즐이 아직 나오지 않았습니다.</span></li>
 <li>(B)-(C)-(A)(③) <span class="x">— (C)의 '수학에 더럽혀진다는 생각'은 (A)의 '수학과 관련 없음' 문구가 먼저 나와야 이해됩니다.</span></li>
 <li>(C)로 시작(④, ⑤) <span class="x">— 스도쿠도, 홍보 문구도 없이 '겁을 준다'가 갑자기 나옵니다.</span></li>
 </ul>
-<div class="tip"><b>순서 공략법</b> <b>for example</b>이 있는 단락은 일반 진술 바로 뒤, <b>However</b> 단락은 반전할 대상(숫자 규칙) 뒤에 옵니다. 연결어 두 개로 순서가 거의 정해집니다.</div>'''
+<div class="tip"><b>순서 공략법</b> <b>for example</b>이 있는 단락은 일반 진술 바로 뒤, <b>But</b> 단락은 반전할 대상(숫자 규칙) 뒤에 옵니다. 연결어 두 개로 순서가 거의 정해집니다.</div>'''
 
 S['37'] = '<h2>37번 · 글의 순서 [2점]</h2>\n' + img(37) + '''<h3>① 단서 정리</h3>
 <table>
@@ -158,17 +158,17 @@ S['37'] = '<h2>37번 · 글의 순서 [2점]</h2>\n' + img(37) + '''<h3>① 단�
 <tr><td>주어진 글</td><td class="l">망원경이 존재하기 <b>전에도</b> 사람들은 우주를 이해하려 했다</td><td class="l">→ 망원경 이전 시대부터</td></tr>
 <tr><td>(C)</td><td class="l">이집트·바빌로니아·그리스·마야인 … 16세기 <b>Copernicus</b>가 맨눈으로 관측</td><td class="l">망원경 이전 관측 → 주어진 글 바로 뒤</td></tr>
 <tr><td>(B)</td><td class="l"><b>He</b> concluded … 지구가 태양 주위를 돈다 … 17세기 초 망원경 발전</td><td class="l">He = Copernicus → (C) 뒤</td></tr>
-<tr><td>(A)</td><td class="l"><b>Using the telescope</b>, Galileo가 목성 위성 발견, 지동설 확증</td><td class="l">(B) 끝의 망원경을 받음 → 맨 끝</td></tr>
+<tr><td>(A)</td><td class="l"><b>Using a telescope</b>, Galileo가 목성 위성 발견, 지동설 확증</td><td class="l">(B) 끝의 망원경을 받음 → 맨 끝</td></tr>
 </table>
 <h3>② 정답: ⑤ (C)-(B)-(A)</h3>
 <div class="key">망원경 이전에도 우주를 이해하려 함 → (C) 고대 민족과 Copernicus의 맨눈 관측 → (B) Copernicus가 지동설을 주장, 이후 망원경이 발전 → (A) 망원경으로 Galileo가 지동설을 확증.</div>
 <h3>③ 오답 순서가 안 되는 이유</h3>
 <ul class="ch">
-<li>(A)로 시작(①) <span class="x">— the telescope와 Copernicus’ theory가 아직 소개되지 않았습니다.</span></li>
+<li>(A)로 시작(①) <span class="x">— 망원경의 발전과 Copernicus’ theory가 아직 소개되지 않았습니다.</span></li>
 <li>(B)로 시작(②, ③) <span class="x">— He가 누구인지 알 수 없습니다.</span></li>
 <li>(C)-(A)-(B)(④) <span class="x">— (C)는 맨눈 관측으로 끝나는데 (A)가 '그 망원경'을 쓰려면 (B)의 망원경 발전이 먼저 필요합니다.</span></li>
 </ul>
-<div class="tip"><b>순서 공략법</b> 역사 소재는 <b>시간 순서</b>(16세기 → 17세기 초)와 <b>대명사(He)·정관사(the telescope)</b>를 함께 보세요.</div>'''
+<div class="tip"><b>순서 공략법</b> 역사 소재는 <b>시간 순서</b>(16세기 → 17세기 초)와 <b>대명사(He)·앞 단락 끝의 새 정보(망원경의 발전)</b>를 함께 보세요.</div>'''
 
 S['38'] = '<h2>38번 · 문장 삽입 [2점]</h2>\n' + img(38) + '''<h3>① 주어진 문장 먼저 해부하기</h3>
 <p>As <b>these communities</b> grew in size, <b>though</b>, the inadequacies of <b>this system</b> would become evident.<br>→ 앞에는 '작은 공동체'와 '어떤 체계(단위 정의 방식)'가, 뒤에는 그 불충분함이 드러나는 예가 와야 합니다.</p>

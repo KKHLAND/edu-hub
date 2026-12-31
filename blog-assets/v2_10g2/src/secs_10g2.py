@@ -105,13 +105,13 @@ S['32'] = '<h2>32번 · 빈칸 추론(구) [3점]</h2>\n' + img(32) + '''<h3>①
 S['33'] = '<h2>33번 · 빈칸 추론(구) [2점]</h2>\n' + img(33) + '''<h3>① 빈칸 문장의 역할</h3>
 <p><b>주제</b> 인간 발달은 고정된 단계가 아니라 계속되는 유연한 과정 → 핵심 개념은 <b>가소성</b>(삶의 경험·환경·생물학적 변화에 따라 변화·적응·재조직하는 능력) → 개인은 수동적 수용자가 아니라 평생 성장하는 능동적 주체 → <b>대조</b> 예전에는 발달이 아동기에만 일어나고 성인기는 안정, 노년은 쇠퇴로 보았다 → 가소성은 발달이 전 생애에 걸쳐 이어진다고 강조한다 → <b>빈칸 문장</b> 변화의 정도는 다를 수 있지만 모든 시기는 ______.</p>
 <h3>② 정답 근거</h3>
-<div class="key"><span class="en">Plasticity refers to the human capacity to <b>change, adapt, and reorganise</b> … development <b>continues across the entire lifespan</b>.</span><br>Although(정도는 달라도) 뒤에는 '그래도 모든 시기에 변화가 가능하다'가 옵니다 → <b>② 적응과 변화의 여지를 허용한다</b>.</div>
+<div class="key"><span class="en">Plasticity refers to the human capacity to <b>change, adapt, and reorganize</b> … development <b>continues across the entire lifespan</b>.</span><br>Although(정도는 달라도) 뒤에는 '그래도 모든 시기에 변화가 가능하다'가 옵니다 → <b>② 적응과 변화의 여지를 허용한다</b>.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
 <li>① is independent of the previous change <span class="x">— 이전 변화와의 독립성은 다루지 않습니다.</span></li>
-<li class="ans">② allows room for adaptation and transformation <span class="o">— 정답.</span> change, adapt, reorganise ↔ adaptation and transformation</li>
+<li class="ans">② allows room for adaptation and transformation <span class="o">— 정답.</span> change, adapt, reorganize ↔ adaptation and transformation</li>
 <li>③ leads to less variation in human development <span class="x">— 변화가 '줄어든다'는 것은 반대입니다.</span></li>
-<li>④ requires stability for meaningful growth to occur <span class="x">— 안정은 예전 관점(adulthood as stability)의 단어입니다.</span></li>
+<li>④ requires stability for meaningful growth to occur <span class="x">— 안정은 예전 관점(adulthood seen as a period of stability)의 단어입니다.</span></li>
 <li>⑤ has its own limit in adjusting to new experiences <span class="x">— Although절의 '정도 차이'를 '한계'로 비튼 함정입니다.</span></li>
 </ul>
 <h3>④ 핵심 구문</h3>
@@ -132,7 +132,7 @@ S['34'] = '<h2>34번 · 빈칸 추론(구) [3점]</h2>\n' + img(34) + '''<h3>①
 </ul>
 <h3>④ 핵심 구문</h3>
 <div class="key"><span class="en">when “things that used to be kept separate bump up against each other, it becomes far more difficult to predict what’s going to happen next.”</span><br>used to be kept separate(예전엔 분리되어 있던) ↔ bump up against each other(서로 부딪힌다): 분리 → 연결의 변화가 정답의 핵심입니다.</div>
-<div class="tip"><b>빈칸 공략법</b> 글에서 반복되는 개념어(<b>links, interdependence, bump up against</b>)를 한 단어로 묶으면 정답의 주어(interconnectedness)가 나옵니다. 숫자·방향을 뒤집은 선택지(⑤ increasing costs)는 본문과 대조해 지우세요.</div>'''
+<div class="tip"><b>빈칸 공략법</b> 글에서 반복되는 개념어(<b>links, interdependence, bump up against</b>)를 한 단어로 묶으면 정답의 주어(interconnectedness)가 나옵니다. 숫자·방향을 뒤집은 선택지(⑤ increasing computing costs)는 본문과 대조해 지우세요.</div>'''
 
 S['36'] = '<h2>36번 · 글의 순서 [2점]</h2>\n' + img(36) + '''<h3>① 단서 정리</h3>
 <table><tr><th>단락</th><th>첫머리 단서</th><th>앞에 와야 할 내용</th></tr>
@@ -146,12 +146,12 @@ S['36'] = '<h2>36번 · 글의 순서 [2점]</h2>\n' + img(36) + '''<h3>① 단�
 <li>④ (C)-(A)-(B) <span class="x">— (A)의 This technique가 가리킬 기법이 (C)에는 없습니다.</span></li>
 <li>②·③ (B) 먼저 <span class="x">— (B)는 '방법'을 묻는 질문에 대한 답인데, 주어진 글에는 질문이 없습니다.</span></li>
 </ul>
-<div class="tip"><b>순서 공략법</b> 단락이 <b>질문(So how can …?)</b>으로 끝나면 다음 단락은 그 답(An effective way is …)으로 시작합니다. 질문 → 답 → This 기법의 효과 순서를 기억하세요.</div>'''
+<div class="tip"><b>순서 공략법</b> 단락이 <b>질문(So how can …?)</b>으로 끝나면 다음 단락은 그 답(An incredibly effective way is …)으로 시작합니다. 질문 → 답 → This 기법의 효과 순서를 기억하세요.</div>'''
 
 S['37'] = '<h2>37번 · 글의 순서 [3점]</h2>\n' + img(37) + '''<h3>① 단서 정리</h3>
 <table><tr><th>단락</th><th>첫머리 단서</th><th>앞에 와야 할 내용</th></tr>
 <tr><td>(A)</td><td class="l"><b>This example</b> illustrates how reappraisal …</td><td class="l">예시 전체(이혼 사례와 감정 차이) → (B)+(C)</td></tr>
-<tr><td>(B)</td><td class="l"><b>Take, for example</b>, someone going through a divorce</td><td class="l">재평가의 일반 진술 → 주어진 글</td></tr>
+<tr><td>(B)</td><td class="l"><b>Take, for example</b>, someone who is going through a divorce</td><td class="l">재평가의 일반 진술 → 주어진 글</td></tr>
 <tr><td>(C)</td><td class="l">As a result of <b>these different construals</b></td><td class="l">서로 다른 해석 → (B)의 두 가지 해석</td></tr></table>
 <h3>② 정답 흐름: (B) - (C) - (A) ③</h3>
 <div class="key">주어진 글: 재평가는 감정을 뿌리에서 바꾼다 → (B) 예: 이혼을 '압도적 상실' 또는 '아프지만 긍정적 결과로 이어질 일'로 해석 → (C) 이런 다른 해석에 따라 다른 감정(강한 슬픔 vs 희망·감사)을 느낀다 → (A) 이 예시는 재평가가 감정 반응을 바꾸고, 반복되면 회복 탄력성의 열쇠가 될 수 있음을 보여 준다.</div>

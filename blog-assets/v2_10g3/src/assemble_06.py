@@ -11,12 +11,12 @@ P = {
  'P2': dict(name='빈칸 추론', items=['31','32','33','34'],
    title='2026년 10월 고3 영어 모의고사 고난도 해설 ② 빈칸 추론 (31~34번)',
    intro='빈칸 추론은 해마다 <b>1등급을 가르는 유형</b>입니다. 2026년 10월 20일 시행 고3 전국연합학력평가 31~34번 네 문항(33·34번 3점)을 빈칸 문장의 역할, 정답 근거, 다섯 개 선택지의 함정까지 모두 풀었습니다.',
-   rows=[('31','빈칸(단어)','④','2점','traits vary, find a range → variation(변이)'),('32','빈칸(구)','⑤','2점','measure the success or failure → 과거 대화의 결과를 분석'),('33','빈칸(구)','⑤','3점','not tidy, gray areas, open-world → 어떤 데이터 세트도 담을 수 없는 세상'),('34','빈칸(구)','②','3점','folk culture, small circle → 대량 문화가 민속 문화로 끌려 들어감')],
-   rules=[('명령문 + and you will ~ 빈칸은 다음 문장과 같은 결과','Do the same … find a range','31'),('One key aspect 빈칸은 다음 문장이 풀어 쓴다','다음 문장의 동사를 요약','32'),('세계의 성격·첫 문장 개념까지 끌어온다','not tidy, folk culture','33, 34')]),
+   rows=[('31','빈칸(단어)','④','2점','traits vary, find a range → variation(변이)'),('32','빈칸(구)','⑤','2점','measure the success or failure → 과거 대화의 결과를 분석'),('33','빈칸(구)','⑤','3점','aren’t nearly as tidy, gray areas, open-world → 어떤 데이터 세트도 담을 수 없는 세상'),('34','빈칸(구)','②','3점','folk culture, small circle → 대량 문화가 민속 문화로 끌려 들어감')],
+   rules=[('명령문 + and you will ~ 빈칸은 다음 문장과 같은 결과','Do the same … find a range','31'),('One key aspect 빈칸은 다음 문장이 풀어 쓴다','다음 문장의 동사를 요약','32'),('세계의 성격·첫 문장 개념까지 끌어온다','aren’t nearly as tidy, folk culture','33, 34')]),
  'P3': dict(name='글의 순서·문장 삽입·요약', items=['36','37','38','39','40'],
    title='2026년 10월 고3 영어 모의고사 고난도 해설 ③ 글의 순서·문장 삽입·요약 (36~40번)',
    intro='글의 순서, 문장 삽입, 요약문은 <b>글의 논리 흐름</b>을 묻는 유형입니다. 2026년 10월 20일 시행 고3 전국연합학력평가 36~40번 다섯 문항(36·38·40번 3점)을 지시어·연결어 단서표와 위치별 점검으로 정리했습니다.',
-   rows=[('36','글의 순서','④','3점','속성 → (C) these attributes, 관찰 불가 → (A) 행동으로 추론 → (B) One may argue … However'),('37','글의 순서','⑤','2점','뇌의 속임수 → (C) For instance 출발 총 → (B) The fact that a pistol → (A) Moreover'),('38','문장 삽입','⑤','3점','다양한 자손 → Some / most → The former … the latter'),('39','문장 삽입','③','2점','경계가 흐릿 → But 과학만 확실한 건 아니다 → Rather, they …'),('40','요약문','①','3점','without even thinking → unconsciously, cohesion achieved → strengthens')],
+   rows=[('36','글의 순서','④','3점','속성 → (C) these attributes, 관찰 불가 → (A) 행동으로 추론 → (B) One may argue … However'),('37','글의 순서','⑤','2점','뇌의 속임수 → (C) For instance 출발 총 → (B) The fact that a pistol → (A) Moreover'),('38','문장 삽입','⑤','3점','다양한 자손 → Some / most → The former … the latter'),('39','문장 삽입','③','2점','경계가 흐릿 → But 과학만 확실한 건 아니다 → Rather, they …'),('40','요약문','①','3점','without even thinking → unconsciously, social cohesion is achieved → strengthens')],
    rules=[('예상 반론(One may argue)은 마지막 단계','앞 단락 끝 소재를 다음 단락이 받는다','36, 37'),('the former/the latter·Rather가 받는 대상 찾기','두 대상·부정 진술이 처음 나오는 문장 뒤','38, 39'),('두 칸을 동시에 본문과 대조','한 칸만 맞는 선택지 함정','40')]),
 }
 ORDER = ['P1', 'P2', 'P3']

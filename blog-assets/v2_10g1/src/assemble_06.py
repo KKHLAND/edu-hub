@@ -11,7 +11,7 @@ P = {
  'P2': dict(name='빈칸 추론', items=['31','32','33','34'],
    title='2026년 10월 고1 영어 모의고사 고난도 해설 ② 빈칸 추론 (31~34번)',
    intro='빈칸 추론은 해마다 <b>1등급을 가르는 유형</b>입니다. 2026년 10월 20일 시행 고1 전국연합학력평가 31~34번 네 문항(33·34번 3점)을 빈칸 문장의 역할, 정답 근거, 다섯 개 선택지의 함정까지 모두 풀었습니다.',
-   rows=[('31','빈칸(단어)','②','2점','not enough of anything + however → Star Trek에는 희소성이 없다'),('32','빈칸(구)','②','2점','outward signal that indicates they listened → 들었다는 것을 보여 줘야'),('33','빈칸(구)','⑤','3점','not merely a background (as commonly supposed) → 장소 = 수동적 배경이라는 생각에 도전'),('34','빈칸(구)','⑤','3점','take as a given, just accept and move on → 다른 수준을 다 설명하지 않고도')],
+   rows=[('31','빈칸(단어)','②','2점','isn’t usually enough of anything + however → Star Trek에는 희소성이 없다'),('32','빈칸(구)','②','2점','outward signal that indicates they listened → 들었다는 것을 보여 줘야'),('33','빈칸(구)','⑤','3점','not merely a background (as commonly supposed) → 장소 = 수동적 배경이라는 생각에 도전'),('34','빈칸(구)','⑤','3점','take as a given, just accept and move on → 다른 수준을 다 설명하지 않고도')],
    rules=[('however 빈칸은 앞 전제의 반대 상황','글 끝 요약 단어로 검증(abundant)','31'),('나열 속 빈칸은 앞 항목과 겹치지 않는 새 조건','This last part is key 뒤가 설명','32'),('통념 반박·반복 표현이 빈칸을 증명한다','as commonly supposed, take as a given','33, 34')]),
  'P3': dict(name='글의 순서·문장 삽입·요약', items=['36','37','38','39','40'],
    title='2026년 10월 고1 영어 모의고사 고난도 해설 ③ 글의 순서·문장 삽입·요약 (36~40번)',

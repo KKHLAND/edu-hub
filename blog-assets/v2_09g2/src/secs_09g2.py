@@ -30,7 +30,7 @@ S['29'] = '<h2>29번 · 어법 [3점]</h2>\n' + img(29) + '''<h3>① 지문 구�
 <ul class="ch">
 <li>① (one) in which <span class="x">— 뒤의 절(islands of cash exchange exist …)이 완전하므로 전치사 + 관계대명사(= where)가 맞습니다.</span></li>
 <li>② Reproducing <span class="x">— 동명사구 주어(삶을 재생산하는 것), 동사는 is. 맞습니다.</span></li>
-<li>③ bring <span class="x">— 지각동사 see + 목적어 + 동사원형: the kind (that) we’ve seen bring about protests. 맞습니다.</span></li>
+<li>③ bring <span class="x">— 지각동사 see + 목적어 + 동사원형: the kind (that) we’ve recently seen bring about populist protests. 맞습니다.</span></li>
 <li>④ abundantly <span class="x">— 자동사 grow를 꾸미는 부사. 맞습니다.</span></li>
 <li class="ans">⑤ which <span class="o">— 정답(틀린 것).</span> 뒤가 완전한 절 → where</li>
 </ul>
@@ -47,11 +47,11 @@ S['30'] = '<h2>30번 · 문맥상 낱말의 쓰임 [3점]</h2>\n' + img(30) + ''
 <li>① observed <span class="x">— 도덕적 허가가 환경 협조의 맥락에서도 '관찰되어' 왔다. 적절합니다.</span></li>
 <li>② restore <span class="x">— 죄책감을 보상하고 균형을 '회복하기' 위해. 적절합니다.</span></li>
 <li class="ans">③ reluctant <span class="o">— 정답(부적절).</span> because + as quickly and easily as possible → inclined</li>
-<li>④ evaluations <span class="x">— 태도를 바꾸듯 과거·미래 행동에 대한 '평가'도 바꾼다. 적절합니다.</span></li>
+<li>④ evaluation <span class="x">— 태도를 바꾸듯 과거·미래 행동에 대한 '평가'도 바꾼다. 적절합니다.</span></li>
 <li>⑤ more <span class="x">— 환경 훼손 증거를 본 뒤 청원서에 서명할 가능성이 '더' 높다(죄책감 보상의 예). 적절합니다.</span></li>
 </ul>
 <h3>④ 핵심 구문</h3>
-<div class="key"><span class="en"><b>In the same way that</b> people may change their attitudes to reduce inconsistencies …, people may also change their evaluations</span><br>In the same way that ~: '~하는 것과 같은 방식으로'. 앞뒤 두 절이 같은 원리를 공유한다는 신호입니다.</div>
+<div class="key"><span class="en"><b>In the same way that</b> people may change their attitudes to reduce inconsistencies …, people may also change their evaluation of past … behaviors</span><br>In the same way that ~: '~하는 것과 같은 방식으로'. 앞뒤 두 절이 같은 원리를 공유한다는 신호입니다.</div>
 <div class="tip"><b>어휘 공략법</b> 밑줄 단어 바로 뒤의 <b>because 이유</b>와 방향이 맞는지 확인하세요. '빨리 쉽게 벗어나고 싶어서 꺼린다'처럼 이유와 행동이 어긋나면 그 단어가 정답입니다.</div>'''
 
 S['42'] = '<h2>42번 · 장문 어휘 [2점] (41번 제목 포함)</h2>\n' + img('41-42', '41~42번') + '''<h3>① 지문 구조</h3>
@@ -105,7 +105,7 @@ S['32'] = '<h2>32번 · 빈칸 추론(구) [3점]</h2>\n' + img(32) + '''<h3>①
 S['33'] = '<h2>33번 · 빈칸 추론(구) [3점]</h2>\n' + img(33) + '''<h3>① 빈칸 문장의 역할</h3>
 <p>심리학 이론들은 상실을 애도하는 것의 중요성에 동의한다 → 애도는 연약함과 죽음을 직시하게 하고 상실 이후 삶의 에너지를 회복하게 한다 → 슬픔을 존중하는 동시에 자기 변신의 기반을 만든다 → 잃은 것을 애도하면 남은 것에 대한 사랑과 헌신이 강해지고 → 피해를 고치거나 보상하려는 욕구가 생긴다 → <b>빈칸 문장</b>: 애도는 ______할 수 있다.</p>
 <h3>② 정답 근거</h3>
-<div class="key"><span class="en">Grief work honours <b>the loss, the sadness</b> … In time this may build <b>a desire to make good from the loss by repairing</b> as many damages as we can</span><br>슬픔(sadness)과 행동하려는 욕구(desire to repair)를 함께 담아야 합니다 → <b>① 우리를 매우 슬프게 하면서 동시에 행동하도록 강하게 동기를 부여한다</b>.</div>
+<div class="key"><span class="en">Grief work honours <b>the loss, the sadness</b> … In time this may build <b>a desire to make good from the loss by repairing</b> as many damages as we can</span><br>슬픔(sadness)과 행동하려는 욕구(a desire to make good from the loss by repairing)를 함께 담아야 합니다 → <b>① 우리를 매우 슬프게 하면서 동시에 행동하도록 강하게 동기를 부여한다</b>.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
 <li class="ans">① 매우 슬프게 하면서 행동하도록 강하게 동기를 부여한다 <span class="o">— 정답.</span> sadness + desire to make good</li>

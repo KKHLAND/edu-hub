@@ -192,7 +192,7 @@ S['38'] = '<h2>38번 · 문장 삽입 [2점]</h2>\n' + img(38) + '''<h3>① 주�
 <div class="tip"><b>문장 삽입 공략법</b> 대명사(it)와 연결어(Instead)로 시작하는 문장의 <b>바로 앞</b>을 의심하세요. it이 가리킬 명사가 바로 앞에 없거나, Instead가 무엇을 대신하는지 불분명한 곳이 주어진 문장의 자리입니다.</div>'''
 
 S['39'] = '<h2>39번 · 문장 삽입 [3점]</h2>\n' + img(39) + '''<h3>① 주어진 문장 먼저 해부하기</h3>
-<div class="key"><span class="en"><b>Nonetheless</b>, for most outsiders <b>even completely transparent practices</b> do not lift the veil behind which such forms of knowledge are hidden — …</span><br>"그럼에도 불구하고, 대부분의 외부인에게는 <b>완전히 투명한 관행조차</b> 그러한 지식이 숨겨진 장막을 걷어 내지 못한다."<br>→ 단서 1: <b>Nonetheless</b> — 앞은 '개방·투명해졌다'는 긍정적 내용이어야 합니다.<br>→ 단서 2: <b>even transparent practices</b> — 앞에 '개방성(openness)'이 언급되어야 합니다.</div>
+<div class="key"><span class="en"><b>Nonetheless</b>, for most outsiders <b>even completely transparent practices</b> do not lift the veil behind which such forms of knowledge are hidden — …</span><br>"그럼에도 불구하고, 대부분의 외부인에게는 <b>완전히 투명한 관행조차</b> 그러한 지식이 숨겨진 장막을 걷어 내지 못한다."<br>→ 단서 1: <b>Nonetheless</b> — 앞은 '개방·투명해졌다'는 긍정적 내용이어야 합니다.<br>→ 단서 2: <b>even completely transparent practices</b> — 앞에 '개방성(openness)'이 언급되어야 합니다.</div>
 <h3>② 위치별 점검</h3>
 <table>
 <tr><th>위치</th><th>앞 문장</th><th>뒤 문장</th><th>판단</th></tr>
@@ -204,7 +204,7 @@ S['39'] = '<h2>39번 · 문장 삽입 [3점]</h2>\n' + img(39) + '''<h3>① 주�
 </table>
 <h3>③ 정답 근거</h3>
 <p>⑤ 앞뒤를 바로 이으면 '개방성이 이상이 되었다 → 더 적극적인 다른 전략이 필요하다'가 되어 <b>논리의 빈틈</b>이 생깁니다. 왜 개방만으로 부족한지가 빠져 있죠. 주어진 문장이 '투명해도 훈련 없이는 이해할 수 없다'는 이유를 채워 줍니다. 정답 <b>⑤</b>.</p>
-<div class="tip"><b>함정 주의</b> ④ 자리도 '과거 → 현재'로 흐름이 바뀌어서 고민되지만, 주어진 문장의 transparent practices는 '개방성'이 언급된 <b>뒤</b>에만 쓸 수 있습니다. 또 마지막 문장의 Other(다른) 전략은 '투명성만으로는 안 된다'는 말이 앞에 있어야 성립합니다.</div>'''
+<div class="tip"><b>함정 주의</b> ④ 자리도 '과거 → 현재'로 흐름이 바뀌어서 고민되지만, 주어진 문장의 completely transparent practices는 '개방성'이 언급된 <b>뒤</b>에만 쓸 수 있습니다. 또 마지막 문장의 Other(다른) 전략은 '투명성만으로는 안 된다'는 말이 앞에 있어야 성립합니다.</div>'''
 
 S['40'] = '<h2>40번 · 요약문 완성 [2점]</h2>\n' + img(40) + '''<h3>① 요약문 구조</h3>
 <div class="key"><span class="en">As goals mature over the course of one’s life, older adults become more selective and <b>(A)</b> their goals according to priorities, sustaining motivation and well-being through a(n) <b>(B)</b> self-view.</span><br>(A) = 우선순위에 따라 목표를 어떻게 하는가 / (B) = 어떤 자기관</div>

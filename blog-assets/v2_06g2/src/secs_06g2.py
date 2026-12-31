@@ -12,7 +12,7 @@ S['21'] = '<h2>21번 · 함축 의미 추론 [3점]</h2>\n' + img(21) + '''<h3>�
 <div class="key"><span class="en">But evolution has seen to it that such internally generated representations are <b>never as authentic as the real thing</b>. This is a wise bit of self-restraint on your genes’ part.</span><br>→ This가 가리키는 것은 바로 앞 문장, 즉 '상상이 진짜만큼 사실적이지 않게 한 것'입니다. 그래서 <b>① 상상이 얼마나 사실적일 수 있는지를 진화가 영리하게 제한한 것</b>이 정답입니다.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
-<li class="ans">① evolution’s clever limiting of how realistic your imagination is <span class="o">— 정답.</span> never as authentic ↔ limiting how realistic, wise ↔ clever</li>
+<li class="ans">① evolution’s clever limiting of how realistic your imagination is <span class="o">— 정답.</span> never as authentic ↔ limiting of how realistic, wise ↔ clever</li>
 <li>② 인간이 논리적 존재로 진화하지 못했다는 눈에 보이는 증거 <span class="x">— 실패가 아니라 '현명한' 장치라고 했으므로 반대 평가입니다.</span></li>
 <li>③ 상상할 수 있는 것에 대한 불필요한 제약 <span class="x">— 제약이긴 하지만 '불필요하다'가 아니라 생존에 꼭 필요한(wise) 것입니다.</span></li>
 <li>④ 진짜 배고픔을 무시하도록 돕는 영리한 유전 전략 <span class="x">— 정반대입니다. 상상으로 배고픔을 무시하지 '못하게' 해서 진짜 음식을 찾게 합니다.</span></li>
@@ -30,7 +30,7 @@ S['29'] = '<h2>29번 · 어법 [3점]</h2>\n' + img(29) + '''<h3>① 지문 구�
 <ul class="ch">
 <li>① offered <span class="x">— the "advance" (which was) offered to civilization: 발전이 문명에 '제공된' 것이므로 과거분사(수동)가 맞습니다.</span></li>
 <li class="ans">② producing <span class="o">— 정답(틀린 것).</span> 본동사 자리 → produced</li>
-<li>③ that <span class="x">— The point is that + 완전한 절(we expect … double duty): 보어 역할을 하는 명사절 접속사 that이 맞습니다.</span></li>
+<li>③ that <span class="x">— The obvious but instructive point here is that + 완전한 절(we expect … double duty): 보어 역할을 하는 명사절 접속사 that이 맞습니다.</span></li>
 <li>④ do <span class="x">— Not only가 문장 앞에 나와 도치: Not only <b>do we expect</b> them …. 주어 we, 일반동사 expect이므로 do가 맞습니다.</span></li>
 <li>⑤ potentially <span class="x">— 형용사 important를 꾸미므로 부사가 맞습니다.</span></li>
 </ul>
@@ -128,7 +128,7 @@ S['34'] = '<h2>34번 · 빈칸 추론(구) [3점]</h2>\n' + img(34) + '''<h3>①
 <li>② negotiate ingredient prices with suppliers to cut costs <span class="x">— 재료(핫도그·빵)는 비싼 자원이 아닙니다. 핵심은 땅값.</span></li>
 <li>③ devise new products to out-compete other vendors <span class="x">— 신제품 경쟁은 나오지 않습니다.</span></li>
 <li>④ promote their business to attract potential customers <span class="x">— 홍보 이야기는 없습니다.</span></li>
-<li class="ans">⑤ substitute public sidewalks for costly commercial space <span class="o">— 정답.</span> free sidewalk ↔ $20,000 rent</li>
+<li class="ans">⑤ substitute public sidewalks for costly commercial space <span class="o">— 정답.</span> space on the public sidewalk is free ↔ $20,000 a year to rent</li>
 </ul>
 <h3>④ 핵심 구문</h3>
 <div class="key"><span class="en">Which of these do you suppose is most expensive in New York City?</span><br>의문사 + do you suppose(think) + 동사: '어느 것이 가장 비싸다고 생각하는가?' do you suppose는 삽입된 말이라 뒤에 바로 동사 is가 옵니다.</div>
@@ -139,7 +139,7 @@ S['36'] = '<h2>36번 · 글의 순서 [3점]</h2>\n' + img(36) + '''<h3>① 단�
 <tr><th>단락</th><th>첫머리 단서</th><th>무엇을 받나</th></tr>
 <tr><td>주어진 글</td><td class="l">대부분의 동물은 생존 투쟁에 <b>모든 시간과 에너지</b>를 쓴다</td><td class="l">→ 남는 시간이 있다면? 이어질 차례</td></tr>
 <tr><td>(B)</td><td class="l"><b>If they do have any time to spare</b>, 쉬거나 잔다 … This was also true for our early ancestors</td><td class="l">they = 주어진 글의 animals, 이야기를 '초기 조상'으로 옮김 → 주어진 글 바로 뒤</td></tr>
-<tr><td>(A)</td><td class="l"><b>But</b> as they slowly evolved into more efficient hunters, the situation changed</td><td class="l">they = (B)의 early ancestors, 식량 찾기에 시달리던 상황을 뒤집음 → (B) 뒤</td></tr>
+<tr><td>(A)</td><td class="l"><b>But</b> as they slowly evolved into more and more efficient hunters, the situation changed</td><td class="l">they = (B)의 early ancestors, 식량 찾기에 시달리던 상황을 뒤집음 → (B) 뒤</td></tr>
 <tr><td>(C)</td><td class="l">특정 지역·시기에 먹이가 풍부하고 사냥 기술이 발달 → 놀라운 번영, <b>time on their hands</b></td><td class="l">(A) 끝의 some degree of affluence를 구체화 → (A) 뒤</td></tr>
 </table>
 <h3>② 정답: ② (B)-(A)-(C)</h3>

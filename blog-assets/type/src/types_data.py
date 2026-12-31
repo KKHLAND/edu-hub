@@ -33,7 +33,7 @@ T['purpose'] = dict(
     data=D(18, {
         '0324g3': 'the column will take a one-month break → 칼럼 휴재 공지',
         '05g3': 'We urge the committee to investigate → 조사 촉구',
-        '06g3': 'we would like to request your participation → 대회 참가 요청',
+        '06g3': 'we would like to ask you to join the competition → 대회 참가 요청',
         '07g3': '불법 투기 관리 감독 강화를 촉구',
         '09g3': '해외 출장으로 연설 초대를 거절',
         '10g3': 'Unfortunately … 주문한 사과파이를 준비할 수 없음을 통보',
@@ -60,7 +60,7 @@ T['mood'] = dict(
         '07g3': 'sinking into despair → felt relief (helpless → relieved)',
         '09g3': '눈물을 닦음 → 사과를 받고 환한 미소 (sad → delighted)',
         '10g3': '설렘, 미소 → 구름·비, 한숨, downhearted (excited → disappointed)',
-        'sn27': 'sighed, frown → eyes widened, heart pounding (frustrated → excited)'},
+        'sn27': 'sighed, frown → eyes widened, heart began pounding (frustrated → excited)'},
         ('①', '반죽이 부풀지 않아 <b>“Ugh! This isn’t working!”</b>, sighed loudly, with a frown(좌절) → 아빠의 조언대로 베이킹파우더를 넣자 반죽이 부풀고 <b>eyes widened, heart began pounding, eagerly</b>(신남). frustrated → excited(①). 전환점은 Seeing her struggle, … offered some advice입니다.')),
     pattern=['<b>감정 방향</b>: 7회 중 5회가 <b>부정 → 긍정</b>(3월, 6월, 7월, 9월, 수능), 2회가 <b>긍정 → 부정</b>(5월 설렘 → 당황, 10월 설렘 → 실망)이었습니다. 긍정 → 부정이 나올 때는 처음의 기대감(anticipation, smiling)이 강하게 묘사된다는 공통점이 있습니다.',
              '<b>신체 반응 단서</b>: heart raced·pounding(설렘 또는 당황), sighed·lowered his head(실망·좌절), eyes widened·opened his mouth(놀람·흥분)가 반복해서 쓰였습니다. 같은 heart raced라도 앞뒤 상황에 따라 설렘(10월)과 당황(5월)으로 갈립니다.',
@@ -82,7 +82,7 @@ T['claim'] = dict(
         '06g3': 'not sufficient … must raise participants’ awareness',
         '07g3': 'should benefit you …, not create an escape route',
         '09g3': '평생 학습은 선택이 아니라 필수 → 평생교육 강화',
-        '10g3': 'Challenge everything … Do I really know? → 끊임없이 질문',
+        '10g3': 'Do I really know? … Challenge everything → 끊임없이 질문',
         'sn27': 'you should study and learn about it → 촬영 전 대상 동물 학습'},
         ('②', '야생 동물 촬영에는 인내·자신감·정밀함이 필요하다는 통념 뒤에 <b>Yet the factor that many don’t consider is preparedness</b> → <b>you should study and learn about it so that you can anticipate its behavior</b>. 촬영하기 전에 대상 동물에 대해 충분히 학습해야 한다(②). ③(카메라·보조 장치 준비)은 preparedness를 장비 준비로 바꾼 함정입니다.')),
     pattern=['<b>주장 신호어</b>: should(7월, 수능), must(5월, 6월), Just the opposite is true(3월), 명령문(10월 Challenge everything)이 쓰였습니다. 9월(평생 학습은 선택이 아니라 필수)을 빼면 모두 이런 표현이 들어간 문장이 정답의 근거였습니다.',
@@ -101,7 +101,7 @@ T['implication'] = dict(
            '선택지가 필자의 <b>평가 방향(긍정·부정)</b>과 맞는지 확인합니다. 핵심어를 그대로 쓰면서 방향을 뒤집은 선택지가 가장 흔한 함정입니다.'],
     data=D(21, {
         '0324g3': '음악가가 신기술 “연구자”가 됨 → 입증 가능한 새로움·형식적 진보에 매달림',
-        '05g3': 'knows … but has no visual image → 움직임은 감지하나 장면은 못 봄',
+        '05g3': 'knows … but it has no visual image → 움직임은 감지하나 장면은 못 봄',
         '06g3': 'the ghost = 의식은 인간만의 것이라는 믿음',
         '07g3': '알맹이는 먹고 껍질은 버려라 → 재능 감탄과 모든 말 수용을 구분',
         '09g3': '사회를 비추는 거울 → 사용자들의 공통 관심사를 드러냄',
@@ -256,7 +256,7 @@ T['notice'] = dict(
         D(28, {
             '0324g3': '상위 세 팀이 상품 → ⑤만 일치',
             '05g3': 'Additional charges … dog’s size or hair type',
-            '06g3': 'Food and drinks will be sold',
+            '06g3': 'Food and beverages will be sold',
             '07g3': '남은 도서는 지역 도서관에 기부',
             '09g3': '성우 Richard Choi를 만날 기회',
             '10g3': '4인 이상 단체 10% 할인',
@@ -309,7 +309,7 @@ T['vocab'] = dict(
         'sn27': '개인 능력은 합산 불가 → additive ✗ non-additive'},
         ('③', '군중 지성은 <b>only where some genuine expert happens to be in the crowd</b>에서만 믿을 만하다고 말한 뒤, 그 이유로 <b>This is because human intelligence is an individual capability that is ___</b>가 이어집니다. 집단에 전문가가 있어야만 한다는 것은 개인의 지능을 더해서 키울 수 <b>없다</b>는 뜻이므로 additive(합산 가능한)가 아니라 <b>non-additive</b>가 되어야 합니다(③).'), snpt3=True),
     pattern=['<b>반의어 교체</b>: 7회 모두 정답이 반의어로 바꾸면 맞아지는 낱말이었습니다(neglects, repel, thin, little, lengthen, important, non-additive). 밑줄마다 반의어를 넣어 보는 것이 가장 확실한 방법입니다.',
-             '<b>이유 문장 근처</b>: 10월(since 뒤), 수능(This is because 뒤), 9월(only further imbalances와 같은 방향)처럼 정답이 <b>이유·근거를 말하는 문장</b> 안에 있는 경우가 많았습니다.',
+             '<b>이유 문장 근처</b>: 10월(since 뒤), 수능(This is because 뒤), 9월(only further these initial imbalances와 같은 방향)처럼 정답이 <b>이유·근거를 말하는 문장</b> 안에 있는 경우가 많았습니다.',
              '<b>배점</b>: 6월, 9월, 10월, 수능이 3점이었습니다. 어려운 문항일수록 정답 낱말 자체는 쉬운 단어(thick, absent, additive)이고, 글의 논리를 따라가야 판단할 수 있었습니다.']
 )
 
@@ -669,7 +669,7 @@ T2['gist'] = dict(
            '선택지가 핵심어와 방향(과대평가 ↔ 과소평가, 분리 ↔ 통합)을 모두 맞게 담았는지 확인하고, 주체가 다른 선택지를 지웁니다.'],
     data=D2(22, {
         '0324g2': 'These two types of traffic should be kept separate',
-        '06g2': 'We overestimate the likelihood of low-probability events',
+        '06g2': 'We overestimate the likelihood of these low-probability events',
         '09g2': 'Eat your sandwich. Taste it. … Then text.',
         '10g2': '플랫폼을 긍정적 변화에 쓸 책임'}),
     pattern=['<b>요지 문장의 형태</b>: should(3월), tend to·overestimate(6월), 명령문(9월 Eat your sandwich), 책임(10월)처럼 <b>필자의 판단이 직접 드러난 문장</b>이 4회 모두 있었습니다.',
@@ -747,7 +747,7 @@ T2['content'] = dict(
         '0324g2': '새 증거 후 빅뱅 모델을 accepted',
         '06g2': '전쟁 중에도 produced many paintings',
         '09g2': 'Yale 입학 준비 → 시력 손상으로 입학 못함',
-        '10g2': 'together with Don Walsh → 단독 ✗'}),
+        '10g2': 'together with U.S. Naval Officer Don Walsh → 단독 ✗'}),
     pattern=['<b>불일치 유형</b>: 입장 반대(3월 받아들였다 ↔ 반대했다), 사실 반대(6월 계속 그렸다 ↔ 중단했다), 계획 ↔ 실제(9월 준비했다 ↔ 입학했다), 인원(10월 공동 ↔ 단독)이 나왔습니다.',
              '<b>인물</b>: 천체물리학자(3월), 화가(6월), 19세기 학자(9월), 심해 탐험가(10월)로 과학·예술 분야 인물이 고르게 나왔습니다.',
              '<b>매력적인 오답 단서</b>: 6월 “작품이 대부분 사라졌다(lost)”처럼 본문의 다른 사실이 정답 선택지를 그럴듯하게 만들었습니다. 선택지와 같은 시점의 문장을 정확히 찾아 대조하세요.']
@@ -772,7 +772,7 @@ T2['notice'] = dict(
             '0324g2': '최대 7일, 한 번 연장 가능',
             '06g2': '10 people maximum',
             '09g2': '3일차 오픈 스튜디오에 친구·가족 초대',
-            '10g2': 'You can write your name in Hangeul'})),
+            '10g2': 'Write your name in Korean characters, Hangeul'})),
     pattern=['<b>27번 함정</b>: 빈도(3월 매월 ↔ 매주), 개수(6월 세 가지 ↔ 네 가지), 조건별 보상(9월 5그루 ↔ 10그루), 장소(10월 로비 ↔ 도서관)를 바꾼 선택지가 정답이었습니다.',
              '<b>28번 오답 패턴</b>: 오답 선택지는 시간(오전 ↔ 오후), 대상 연령, 금액(워크숍당 ↔ 전체), 무료 ↔ 유료, 장소(맞은편 ↔ 안)를 하나씩 바꿨습니다. 정답은 안내문 문장을 그대로 옮긴 것이었습니다.',
              '<b>정답 번호</b>: 27번은 ③이 2회, ④·⑤가 1회씩, 28번은 ③·④가 각각 2회였습니다. 번호보다 숫자·장소 대조가 확실한 방법입니다.']
@@ -898,12 +898,12 @@ T2['order'] = dict(
         D2(36, {
             '0324g2': '(B) this need, (A) also → (C)-(B)-(A)',
             '06g2': '(A) But 효율적 사냥꾼 → (B)-(A)-(C)',
-            '09g2': '(A) For example, (B) But later → (C)-(A)-(B)',
+            '09g2': '(A) For example, (B) Later, though, → (C)-(A)-(B)',
             '10g2': '(B) effective way ← 질문, (A) This technique → (C)-(B)-(A)'}),
         D2(37, {
             '0324g2': '(A) And, (C) By contrast → (B)-(A)-(C)',
             '06g2': '(C) All these responses, (B) Because of this → (C)-(B)-(A)',
-            '09g2': '(B) In contrast, (A) This phenomenon → (C)-(B)-(A)',
+            '09g2': '(B) By contrast, (A) This phenomenon → (C)-(B)-(A)',
             '10g2': '(B) Take, for example, (C) these construals → (B)-(C)-(A)'})),
     pattern=['<b>시작 단락</b>: 8문항 중 (C)로 시작하는 정답이 5회, (B)로 시작하는 정답이 3회였고 (A)로 시작한 경우는 없었습니다. 가장 많이 나온 순서는 <b>(C)-(B)-(A)</b>로 4회(3월·10월 36번, 6월·9월 37번)였습니다.',
              '<b>결정적 단서</b>: This technique(10월 36번), All these responses(6월 37번), This phenomenon(9월 37번), This example(10월 37번)처럼 <b>앞 단락을 통째로 받는 지시어 명사구</b>가 가장 확실한 연결 고리였습니다.',
@@ -1030,7 +1030,7 @@ T1['purpose'] = dict(
            '<b>regret to inform, invite, would be grateful, request</b> 같은 신호어가 있는 문장을 찾아 밑줄을 긋습니다.',
            '선택지의 동사(연기·독려·변경·요청)가 그 문장과 같은지 확인하고, 본문에 나오지 않는 내용(관람 유의사항)이나 방향이 다른 선택지(새로 개설)를 지웁니다.'],
     data=D1G(18, {
-        '0324g1': 'regret to inform you that the reopening must be delayed',
+        '0324g1': 'regret to inform you that the center’s reopening must be delayed',
         '06g1': 'I am pleased to invite you … grateful if you could join',
         '09g1': '한파 예보 → 장소를 과학 박물관으로 변경',
         '10g1': '외부 과정 연수 비용 일부 지원 요청'}),
@@ -1070,9 +1070,9 @@ T1['claim'] = dict(
     data=D1G(20, {
         '0324g1': '개인적 이야기로 청중의 마음을 열어라',
         '06g1': 'So, step up to the plate … help your child',
-        '09g1': 'Focus on engagement, not entertainment',
+        '09g1': 'Focus on engagement rather than entertainment',
         '10g1': '다른 정체성 위에 세계 시민 정체성을 더하라'}),
-    pattern=['<b>주장 표현</b>: 6월(So, step up to the plate), 9월(Focus on engagement, not entertainment)처럼 <b>명령문</b>으로 주장이 직접 나온 글이 많았습니다.',
+    pattern=['<b>주장 표현</b>: 6월(So, step up to the plate), 9월(Focus on engagement rather than entertainment)처럼 <b>명령문</b>으로 주장이 직접 나온 글이 많았습니다.',
              '<b>대조 구조</b>: 주장 ↔ 사람(3월), 재미 ↔ 참여(9월), 대체 ↔ 더하기(10월)처럼 <b>두 가지를 대비</b>하고 한쪽을 택하는 글이 자주 나왔습니다.',
              '<b>단골 오답</b>: 9월 ③(규칙·보상 늘리기)처럼 정반대인 선택지, 10월 ②(세계 시민 의무 우선)처럼 본문보다 <b>지나치게 강한</b> 선택지가 함정이었습니다. 10월은 This doesn’t mean that … replaces라는 문장이 결정적 근거였습니다.']
 )
@@ -1173,7 +1173,7 @@ _t1('content', '내용 일치(인물)', [26], '#7d3c98', '인물 연표의 시�
     ['선택지를 먼저 훑어 <b>찾아야 할 정보</b>(졸업, 상, 연도, 포기 여부)를 확인합니다.',
      '본문을 순서대로 읽으며 선택지 번호를 해당 문장 옆에 적습니다.',
      '<b>before/after/during, three years later, never</b> 같은 시점·부정 표현을 꼼꼼히 비교합니다.'],
-    D1G(26, {'0324g1': 'never gave up piano ↔ 포기했다 ✗',
+    D1G(26, {'0324g1': 'never gave up playing the piano ↔ 포기했다 ✗',
              '06g1': 'After graduating ↔ 졸업 전 ✗',
              '09g1': 'after his death ↔ 생전 ✗',
              '10g1': 'three years later(2000년) ↔ 같은 해 ✗'}),

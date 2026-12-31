@@ -30,7 +30,7 @@ S['29'] = '<h2>29번 · 어법 [3점]</h2>\n' + img(29) + '''<h3>① 지문 구�
 <ul class="ch">
 <li>① reported <span class="x">— 관계사절 who were working remotely 뒤 문장의 본동사입니다. 주어 young people에 맞는 과거 동사로 적절합니다.</span></li>
 <li>② themselves <span class="x">— embed의 목적어가 주어 those(older generations)와 같으므로 재귀대명사가 맞습니다.</span></li>
-<li>③ it <span class="x">— find it difficult to work …에서 진목적어 to work를 대신하는 가목적어 it입니다.</span></li>
+<li>③ it <span class="x">— found it difficult to work …에서 진목적어 to work를 대신하는 가목적어 it입니다.</span></li>
 <li>④ where <span class="x">— a hybrid model을 선행사로 하고 뒤에 완전한 문장(they can work from home …)이 오므로 관계부사 where가 맞습니다.</span></li>
 <li class="ans">⑤ chooses <span class="o">— 정답(틀림).</span> allow + 목적어 + to choose</li>
 </ul>

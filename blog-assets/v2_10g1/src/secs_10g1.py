@@ -77,14 +77,14 @@ S['31'] = '<h2>31번 · 빈칸 추론(단어) [2점]</h2>\n' + img(31) + '''<h3>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
 <li>① bias <span class="x">— 편견에 대한 언급은 없습니다.</span></li>
-<li class="ans">② scarcity <span class="o">— 정답.</span> isn’t enough of anything ↔ scarcity, abundant의 반의어</li>
+<li class="ans">② scarcity <span class="o">— 정답.</span> isn’t usually enough of anything ↔ scarcity, abundant의 반의어</li>
 <li>③ pollution <span class="x">— 환경 이야기는 나오지 않습니다.</span></li>
 <li>④ diversity <span class="x">— 모두가 다양한 직업(explorer, artist …)을 갖는다는 문장에서 떠올리기 쉬운 함정입니다.</span></li>
 <li>⑤ efficiency <span class="x">— 시장과 가격이 '효율적 배분'을 위한 것이라 헷갈리지만, 효율이 없다는 글이 아닙니다.</span></li>
 </ul>
 <h3>④ 핵심 구문</h3>
 <div class="key"><span class="en">Technology has allowed that society <b>to reproduce</b> any food they want, <b>transport</b> themselves …, <b>communicate</b> …, and <b>travel</b> among the stars.</span><br>allow + 목적어 + to부정사에서 to reproduce, (to) transport, (to) communicate, (to) travel이 병렬로 이어집니다.</div>
-<div class="tip"><b>빈칸 공략법</b> 빈칸 문장에 <b>however</b>가 있으면 바로 앞 문장의 핵심어(not enough)의 반대 상황을 만드세요. 글 끝의 요약 단어(abundant)로 답을 검증합니다.</div>'''
+<div class="tip"><b>빈칸 공략법</b> 빈칸 문장에 <b>however</b>가 있으면 바로 앞 문장의 핵심어(isn’t usually enough)의 반대 상황을 만드세요. 글 끝의 요약 단어(abundant)로 답을 검증합니다.</div>'''
 
 S['32'] = '<h2>32번 · 빈칸 추론(구) [2점]</h2>\n' + img(32) + '''<h3>① 빈칸 문장의 역할</h3>
 <p><b>주제</b> 사람들은 '들어 준다'고 느끼고 싶어 한다 → 그러려면 세 가지가 필요하다 → 첫째, 상대가 주의를 기울였다 / 둘째, 상대가 이해했다 / <b>셋째(빈칸)</b> 상대가 ______ → This last part is key → 반응이 없는 사람을 상상해 보라: 다 들었더라도 <b>밖으로 드러나는 신호</b>가 없으면 들었는지 알 수 없다.</p>

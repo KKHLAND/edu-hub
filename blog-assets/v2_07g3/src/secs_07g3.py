@@ -68,7 +68,7 @@ S['42'] = '<h2>42번 · 장문 어휘 [2점] (41번 제목 포함, 41번 3점)</
 </ul>
 <h3>④ 41번 제목도 함께 [3점]</h3>
 <div class="key">주화는 상인들의 실용적 필요에서 시작되었고, 왕들은 수익을 위해 주조를 독점했다(얼굴까지 새김) → <b>① Coinage: How It Evolved from Practical Necessity to Royal Power</b>. ③(주화가 신뢰를 보장하지 못했다)은 오히려 균일한 주화가 신뢰를 주었다는 내용과 반대이고, ⑤는 너무 넓은 제목입니다.</div>
-<div class="tip"><b>장문 어휘 공략법</b> 의문문 속 밑줄(Why would kings … (e)?)은 <b>바로 뒤 답변 문장</b>(monopoly)과 맞춰 보세요. 독점과 경쟁자 합법화는 함께 갈 수 없습니다.</div>'''
+<div class="tip"><b>장문 어휘 공략법</b> 의문문 속 밑줄(Why then would ancient kings … (e) …?)은 <b>바로 뒤 답변 문장</b>(monopoly)과 맞춰 보세요. 독점과 경쟁자 합법화는 함께 갈 수 없습니다.</div>'''
 
 S['31'] = '<h2>31번 · 빈칸 추론(단어) [2점]</h2>\n' + img(31) + '''<h3>① 빈칸 문장의 역할</h3>
 <p><b>빈칸 문장(주제)</b> 정치와 경제는 ______을 다루는 방식이 근본적으로 다르다 → 예: 시내버스 요금이 너무 낮아 낡은 버스를 교체할 수 없으면, 경제 논리로는 장기적으로 요금을 올려야 한다 → 그러나 요금 인상에 반대하는 정치인은 다음 선거에서 표를 얻는다 → 결과는 한꺼번에가 아니라 시간에 걸쳐 퍼져서, 몇 년 뒤에야 승객이 배차 간격이 길어진 것을 알아챈다.</p>
@@ -191,7 +191,7 @@ S['39'] = '<h2>39번 · 문장 삽입 [3점]</h2>\n' + img(39) + '''<h3>① 주�
 <tr><th>위치</th><th>앞 / 뒤</th><th>판단</th></tr>
 <tr><td>①</td><td class="l">자연의 변화는 문화적 기억에 기록된다 / Snowchange 협동조합 소개</td><td class="l">× 예시가 아직 시작 전</td></tr>
 <tr><td>②·③</td><td class="l">원주민 공동체의 기후 변화 기록(소나무 호수가 자작나무로)</td><td class="l">× 예시 진행 중</td></tr>
-<tr><td>④</td><td class="l">앞: 이렇게 환경 변화 인식이 원주민 역사·지식에 담긴다 / 뒤: All too often, <b>this blinds us</b> to deeper, longer changes</td><td class="l">○ such extensive memory banks ← 앞, this(짧은 주의) → 뒤</td></tr>
+<tr><td>④</td><td class="l">앞: 이렇게 환경 변화 인식이 원주민 역사·지식에 담긴다 / 뒤: All too often, <b>this blinds us</b> to deeper, longer changes</td><td class="l">○ such extensive cultural memory banks ← 앞, this(짧은 주의) → 뒤</td></tr>
 <tr><td>⑤</td><td class="l">앞: this blinds us … / 뒤: 기후 변화가 그 예</td><td class="l">× this가 가리킬 말이 앞에 없음</td></tr>
 </table>
 <h3>③ 정답: ④</h3>

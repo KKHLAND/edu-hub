@@ -48,11 +48,11 @@ S['30'] = '<h2>30번 · 문맥상 낱말의 쓰임 [3점]</h2>\n' + img(30) + ''
 <li>② altering <span class="x">— 원래 스스로 존재하던 생태계를 '바꾸고' 있다. 적절합니다.</span></li>
 <li>③ overtaking <span class="x">— 해충의 물결이 식물을 '덮친다'(처음 몇 년). 적절합니다.</span></li>
 <li>④ allow <span class="x">— 식물·매개자·해충이 균형을 이루도록 '허용하다'. 적절합니다.</span></li>
-<li class="ans">⑤ shorten <span class="o">— 정답(부적절).</span> only further imbalances와 같은 부정적 방향 → lengthen</li>
+<li class="ans">⑤ shorten <span class="o">— 정답(부적절).</span> only further these initial imbalances와 같은 부정적 방향 → lengthen</li>
 </ul>
 <h3>④ 핵심 구문</h3>
 <div class="key"><span class="en"><b>the more</b> herbs you grow, <b>the more</b> you will attract pollinators and “good” bugs</span><br>the 비교급 ~, the 비교급 …: '~할수록 더 …하다'. 허브의 긍정적 효과를 강조하는 구문입니다.</div>
-<div class="tip"><b>어휘 공략법</b> and로 나란히 이어진 두 동사(further imbalances and shorten)는 <b>같은 방향</b>이어야 합니다. 한쪽만 긍정적인 단어가 정답입니다.</div>'''
+<div class="tip"><b>어휘 공략법</b> and로 나란히 이어진 두 동사(further these initial imbalances and shorten)는 <b>같은 방향</b>이어야 합니다. 한쪽만 긍정적인 단어가 정답입니다.</div>'''
 
 S['42'] = '<h2>42번 · 장문 어휘 [3점] (41번 제목 포함)</h2>\n' + img('41-42', '41~42번') + '''<h3>① 지문 구조</h3>
 <p><b>주장</b> Maloney: 과장된 제품 주장에 대한 불신은 종종 자연스러운 호기심에 압도된다 → 불일치를 해결하려고 메시지를 받아들이고 제품을 써 본다 → <b>실험</b> 광고를 믿은 집단 / 확신에 차서 불신한 집단 / '호기심 어린 불신' 집단 → 시험 구매 의향: 확신 불신 18%, 믿은 집단 34%, 호기심 어린 불신 44% → <b>결론</b> 주장을 믿지는 않게 하되 (d)___하게 만드는 광고가 가장 효과적이다.</p>
@@ -83,7 +83,7 @@ S['31'] = '<h2>31번 · 빈칸 추론(단어) [2점]</h2>\n' + img(31) + '''<h3>
 <li>⑤ Competition <span class="x">— 경쟁이 아니라 함께 있는 것이 생존 조건이었습니다.</span></li>
 </ul>
 <h3>④ 핵심 구문</h3>
-<div class="key"><span class="en">______ was <b>not merely</b> a matter of safety <b>but also</b> survival.</span><br>not merely A but also B: 'A뿐만 아니라 B도'. 뒤 문장(혼자서는 해낼 수 없었다)이 B(생존)를 설명합니다.</div>
+<div class="key"><span class="en">______ was <b>not merely</b> a matter of safety <b>but also</b> of survival.</span><br>not merely A but also B: 'A뿐만 아니라 B도'. 뒤 문장(혼자서는 해낼 수 없었다)이 B(생존)를 설명합니다.</div>
 <div class="tip"><b>빈칸 공략법</b> 빈칸이 글 끝에 있으면 앞에서 반복된 핵심 개념(excluded, alienated, group)을 <b>반대말로 뒤집은 명사</b>가 정답인 경우가 많습니다.</div>'''
 
 S['32'] = '<h2>32번 · 빈칸 추론(구) [2점]</h2>\n' + img(32) + '''<h3>① 빈칸 문장의 역할</h3>
@@ -96,7 +96,7 @@ S['32'] = '<h2>32번 · 빈칸 추론(구) [2점]</h2>\n' + img(32) + '''<h3>①
 <li>② 다른 사람의 반응에 덜 민감한 <span class="x">— 문제는 남의 '반응'이 아니라 들어오는 '자극'의 예측입니다.</span></li>
 <li>③ 집중하는 능력이 더 강한 <span class="x">— 집중력은 나오지 않습니다.</span></li>
 <li>④ 변화에 적응하는 것이 더 느린 <span class="x">— change(변화)라는 단어를 이용한 함정. 느리다면 오히려 더 잘 놀랄 것입니다.</span></li>
-<li class="ans">⑤ 자극을 예측하는 데 더 능숙한 <span class="o">— 정답.</span> and hence more difficult to surprise</li>
+<li class="ans">⑤ 자극을 예측하는 데 더 능숙한 <span class="o">— 정답.</span> and hence are more difficult to surprise</li>
 </ul>
 <h3>④ 핵심 구문</h3>
 <div class="key"><span class="en"><b>Not only are</b> our sensory systems organized to detect change, <b>but</b> they are most tuned to stimuli that are unexpected</span><br>부정어 Not only가 문두에 나와 be동사와 주어가 도치되었습니다(are our sensory systems).</div>
@@ -158,7 +158,7 @@ S['37'] = '<h2>37번 · 글의 순서 [3점]</h2>\n' + img(37) + '''<h3>① 단�
 <tr><td>주어진 글</td><td class="l">양식 대서양 연어의 초기 선별은 <b>40개의 서로 다른 강</b>에서 잡은 물고기로 이루어졌다</td><td class="l">→ 강마다 다른 점이 이어질 차례</td></tr>
 <tr><td>(C)</td><td class="l"><b>Every salmon river</b> has its own unique set of challenges … 유콘강, 북쪽 강</td><td class="l">40개 강의 차이를 구체화 → 바로 뒤</td></tr>
 <tr><td>(A)</td><td class="l"><b>But whatever the manifestation of difference</b> … 교배하면 더 빨리 자랐다</td><td class="l">(C)의 차이를 받아 반전 → (C) 뒤</td></tr>
-<tr><td>(B)</td><td class="l"><b>And because</b> salmon can produce many thousands of offspring … 빠르게 새 품종</td><td class="l">(A)의 교배에 이유·결과를 더함 → 맨 끝</td></tr>
+<tr><td>(B)</td><td class="l"><b>And because</b> salmon … can produce many thousands of offspring … 빠르게 새 품종</td><td class="l">(A)의 교배에 이유·결과를 더함 → 맨 끝</td></tr>
 </table>
 <h3>② 정답: ④ (C)-(A)-(B)</h3>
 <div class="key">40개 강의 연어로 선별 → (C) 강마다 다른 환경에 적응한 물고기(지방 비축, 빠른 성장) → (A) 그러나 차이가 무엇이든 특정 계통을 교배하면 더 빨리 자랐다 → (B) 그리고 연어는 자손이 수천 마리라 소수의 개체로 새로운 고생산 품종을 빠르게 만들 수 있었다.</div>
@@ -199,7 +199,7 @@ S['39'] = '<h2>39번 · 문장 삽입 [3점]</h2>\n' + img(39) + '''<h3>① 주�
 S['40'] = '<h2>40번 · 요약문 완성 [2점]</h2>\n' + img(40) + '''<h3>① 요약문 구조</h3>
 <p>While stage lighting designs in the early days focused on <b>(A)</b> visibility, they later shifted to <b>(B)</b> illumination to enhance dramatic effect.<br>→ 초기 무대 조명은 가시성을 (A)하는 데 집중했지만, 이후 극적 효과를 높이려고 (B)한 조명으로 바뀌었다.</p>
 <h3>② 정답 근거</h3>
-<div class="key"><span class="en">the philosophy of lighting was based on the premise that <b>more was better</b> … <b>selective visibility</b>, which simply refers to revealing to an audience <b>only what needs to be seen</b></span><br>(A) 많을수록 좋다 = 가시성을 <b>maximizing(극대화)</b>. (B) 보여야 할 것만 선택적으로 = <b>strategic(전략적인)</b> 조명. 정답은 <b>① maximizing …… strategic</b>.</div>
+<div class="key"><span class="en">this philosophy of lighting was based on the premise that <b>more was better</b> … <b>selective visibility</b>, which simply refers to revealing to an audience <b>only what needs to be seen</b></span><br>(A) 많을수록 좋다 = 가시성을 <b>maximizing(극대화)</b>. (B) 보여야 할 것만 선택적으로 = <b>strategic(전략적인)</b> 조명. 정답은 <b>① maximizing …… strategic</b>.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
 <li class="ans">① maximizing …… strategic <span class="o">— 정답.</span> more was better ↔ maximizing, selective ↔ strategic</li>

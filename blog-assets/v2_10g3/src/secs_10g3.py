@@ -12,7 +12,7 @@ S['21'] = '<h2>21번 · 함축 의미 추론 [3점]</h2>\n' + img(21) + '''<h3>�
 <div class="key"><span class="en">Translators don’t simply “recognize” what’s there, but nor are we “changing” it into anything <b>it isn’t already</b></span><br>사진 현상은 필름에 이미 있는 상을 눈에 보이게 하는 과정입니다. 즉 <b>① 새로운 것을 지어내지 않고 이미 있는 것을 보이게 한다</b>입니다.</div>
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
-<li class="ans">① brings into view what already exists without inventing anything new <span class="o">— 정답.</span> reveals ↔ brings into view, nor changing it into anything it isn’t already ↔ without inventing</li>
+<li class="ans">① brings into view what already exists without inventing anything new <span class="o">— 정답.</span> reveals ↔ brings into view, nor are we changing it into anything it isn’t already ↔ without inventing</li>
 <li>② invents ideologically driven values that are not grounded in the original <span class="x">— '지어낸다(invent)'는 글이 부정한 '변형'입니다.</span></li>
 <li>③ provides detailed background information … to enhance reader comprehension <span class="x">— 배경 정보 제공은 글에 없습니다.</span></li>
 <li>④ introduces a completely new interpretation that appeals to the target readers <span class="x">— '완전히 새로운 해석'은 changing it into anything it isn’t already와 반대입니다.</span></li>
@@ -35,7 +35,7 @@ S['29'] = '<h2>29번 · 어법 [2점]</h2>\n' + img(29) + '''<h3>① 지문 구�
 <li>⑤ to claim <span class="x">— it is tempting to claim: 가주어 it의 진주어 to부정사가 맞습니다.</span></li>
 </ul>
 <h3>④ 핵심 구문</h3>
-<div class="key"><span class="en">this claim of pure rationality is <b>so</b> strong <b>that</b> we don’t even have to defend the result</span><br>so ~ that …: '너무 ~해서 …하다'. 연역에 대한 믿음이 얼마나 강한지 보여 주는 결론 문장입니다.</div>
+<div class="key"><span class="en">this claim to pure rationality is <b>so</b> strong <b>that</b> we don’t even have to defend the result</span><br>so ~ that …: '너무 ~해서 …하다'. 연역에 대한 믿음이 얼마나 강한지 보여 주는 결론 문장입니다.</div>
 <div class="tip"><b>어법 공략법</b> 관계사 자리가 나오면 <b>뒤 절이 완전한지</b>부터 보세요. 완전하면 관계부사·전치사 + 관계대명사(where, in which), 불완전하면 관계대명사(which, that)입니다.</div>'''
 
 S['30'] = '<h2>30번 · 문맥상 낱말의 쓰임 [3점]</h2>\n' + img(30) + '''<h3>① 지문 구조</h3>
@@ -112,11 +112,11 @@ S['33'] = '<h2>33번 · 빈칸 추론(구) [3점]</h2>\n' + img(33) + '''<h3>①
 <li>② clear rules and boundaries dominate <span class="x">— aren’t nearly as tidy와 정반대입니다.</span></li>
 <li>③ humans cannot influence in any way <span class="x">— 인간의 영향력은 글의 초점이 아닙니다.</span></li>
 <li>④ we have under control owing to AI <span class="x">— AI가 아직 믿을 수 없다는 글과 반대입니다.</span></li>
-<li class="ans">⑤ no data set can ever contain <span class="o">— 정답.</span> gray areas, open-world, not tidy</li>
+<li class="ans">⑤ no data set can ever contain <span class="o">— 정답.</span> gray areas, open-world, aren’t nearly as tidy</li>
 </ul>
 <h3>④ 핵심 구문</h3>
 <div class="key"><span class="en">they will improve <b>only by</b> mirroring more of the patterns found in our intelligent performances</span><br>only by -ing: '~해야만'. 데이터 증가만으로는 부족하고 인간 지능의 패턴을 모방해야 한다는 조건을 강조합니다.</div>
-<div class="tip"><b>빈칸 공략법</b> 빈칸이 'a world that ______'처럼 배경을 묘사하면, 글이 반복한 세계의 성격(not tidy, gray areas, open-world)을 한 구로 바꾼 선택지를 찾으세요.</div>'''
+<div class="tip"><b>빈칸 공략법</b> 빈칸이 'a world that ______'처럼 배경을 묘사하면, 글이 반복한 세계의 성격(aren’t nearly as tidy, gray areas, open-world)을 한 구로 바꾼 선택지를 찾으세요.</div>'''
 
 S['34'] = '<h2>34번 · 빈칸 추론(구) [3점]</h2>\n' + img(34) + '''<h3>① 빈칸 문장의 역할</h3>
 <p><b>배경</b> 상업 문화가 민속 문화 관행을 지하로 밀어냈지만, 사람들은 여전히 노래를 짓고 시를 썼으며, 대중 매체에 반응하는 풀뿌리 팬 공동체가 생겼다 → <b>구분</b> 대량 문화(생산의 범주) vs 대중문화(소비의 범주) → 대중문화는 대량 문화의 재료가 소비자 손에 들어가 '우리 노래'가 되거나 팬 소설을 낳을 때 생긴다 → <b>빈칸 문장</b> 다시 말해 대중문화는 ______할 때 일어난다 → 이 대안적 문화 경제는 닫힌 문 뒤, 작은 친구·이웃 사이에서만 돌았다.</p>
@@ -125,7 +125,7 @@ S['34'] = '<h2>34번 · 빈칸 추론(구) [3점]</h2>\n' + img(34) + '''<h3>①
 <h3>③ 선택지 전부 분석</h3>
 <ul class="ch">
 <li>① fans react to media content as its producers intended <span class="x">— '우리 노래', 팬 소설은 제작자 의도를 넘어선 재창조입니다.</span></li>
-<li class="ans">② mass culture gets pulled back into folk culture <span class="o">— 정답.</span> folk culture underground → grassroots → small circle</li>
+<li class="ans">② mass culture gets pulled back into folk culture <span class="o">— 정답.</span> folk culture practices underground → grassroots → small circle</li>
 <li>③ the market blocks otherwise accessible content <span class="x">— 시장의 차단은 나오지 않습니다.</span></li>
 <li>④ culture industries import unknown folk practices <span class="x">— 산업은 이 경제를 마주할 필요조차 없었다고 했습니다.</span></li>
 <li>⑤ the industry popularizes overlooked cultural practices <span class="x">— 주체가 산업이 아니라 소비자입니다.</span></li>

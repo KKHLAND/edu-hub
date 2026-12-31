@@ -16,7 +16,7 @@ P = {
  'P3': dict(name='글의 순서·문장 삽입·요약', items=['36','37','38','39','40'],
    title='2026년 6월 고1 영어 모의고사 고난도 해설 ③ 글의 순서·문장 삽입·요약 (36~40번)',
    intro='글의 순서, 문장 삽입, 요약문은 <b>글의 논리 흐름</b>을 묻는 유형입니다. 2026년 6월 고1 학평 36~40번 다섯 문항(37·39번 3점)을 지시어·연결어 단서표와 위치별 점검으로 정리했습니다.',
-   rows=[('36','글의 순서','②','2점','춥고 건조 → this type of climate → 따뜻하고 습함'),('37','글의 순서','⑤','3점','We access by → However → But it has a limit'),('38','문장 삽입','③','2점','테스트 → 결과 → the same effects 확인 실험'),('39','문장 삽입','③','3점','this process + Unfortunately → And forests gone'),('40','요약문','①','2점','unconscious·before → automatic, justify → support')],
+   rows=[('36','글의 순서','②','2점','춥고 건조 → this type of climate → 따뜻하고 습함'),('37','글의 순서','⑤','3점','We access long-term memory by → However → But remember it has a limit'),('38','문장 삽입','③','2점','테스트 → 결과 → the same effects 확인 실험'),('39','문장 삽입','③','3점','this process + Unfortunately → And with half of the Earth’s forests gone'),('40','요약문','①','2점','unconscious·before → automatic, justify → support')],
    rules=[('시간·인과 순서가 곧 글의 순서','빙하기 → 기온 상승 → 정착','36'),('역접은 바로 앞 단락을 뒤집는다','However, But이 무엇과 대조하는지','37, 39'),('실험은 방법 → 결과 → 추가 실험','the same effects가 가리킬 결과 찾기','38')]),
 }
 ORDER = ['P1', 'P2', 'P3']
